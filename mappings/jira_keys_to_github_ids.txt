@@ -28120,6 +28120,7 @@ JENKINS-44250:jenkinsci/pipeline-maven-plugin#1035
 JENKINS-44255:jenkinsci/jenkins#22083
 JENKINS-44256:jenkinsci/job-dsl-plugin#2194
 JENKINS-44258:jenkinsci/blueocean-plugin#4124
+JENKINS-44259:jenkinsci/prometheus-plugin#865
 JENKINS-44260:jenkinsci/blueocean-plugin#4125
 JENKINS-44262:jenkinsci/git-plugin#3101
 JENKINS-44263:jenkinsci/envinject-plugin#593
@@ -28297,6 +28298,7 @@ JENKINS-44504:jenkinsci/packaging#637
 JENKINS-44508:jenkinsci/acceptance-test-harness#2443
 JENKINS-44510:jenkinsci/pipeline-aws-plugin#397
 JENKINS-44511:jenkinsci/pipeline-model-definition-plugin#1087
+JENKINS-44513:jenkinsci/prometheus-plugin#866
 JENKINS-44515:jenkinsci/lockable-resources-plugin#880
 JENKINS-44518:jenkinsci/job-config-history-plugin#523
 JENKINS-44520:jenkinsci/workflow-job-plugin#618
@@ -31519,6 +31521,7 @@ JENKINS-49215:jenkinsci/git-plugin#3258
 JENKINS-49217:jenkinsci/jenkins#22545
 JENKINS-49219:jenkinsci/subversion-plugin#1451
 JENKINS-49221:jenkinsci/remoting#1303
+JENKINS-49222:jenkinsci/prometheus-plugin#867
 JENKINS-49226:jenkinsci/pipeline-model-definition-plugin#1216
 JENKINS-49227:jenkinsci/pipeline-maven-plugin#1112
 JENKINS-49229:jenkinsci/build-failure-analyzer-plugin#329
@@ -36978,6 +36981,7 @@ JENKINS-58239:jenkinsci/jenkins#20481
 JENKINS-58240:jenkinsci/jenkins#20482
 JENKINS-58244:jenkinsci/jira-plugin#1092
 JENKINS-58245:jenkinsci/workflow-aggregator-plugin#1044
+JENKINS-58246:jenkinsci/prometheus-plugin#868
 JENKINS-58248:jenkinsci/jenkins#20483
 JENKINS-58251:jenkinsci/role-strategy-plugin#582
 JENKINS-58252:jenkinsci/hpe-application-automation-tools-plugin#1342
@@ -36995,6 +36999,7 @@ JENKINS-58267:jenkinsci/gitlab-branch-source-plugin#576
 JENKINS-58268:jenkinsci/gitlab-branch-source-plugin#577
 JENKINS-58269:jenkinsci/gitlab-branch-source-plugin#578
 JENKINS-58270:jenkinsci/gitlab-branch-source-plugin#579
+JENKINS-58271:jenkinsci/prometheus-plugin#869
 JENKINS-58272:jenkinsci/hpe-application-automation-tools-plugin#1343
 JENKINS-58273:jenkinsci/workflow-aggregator-plugin#1045
 JENKINS-58280:jenkinsci/jira-plugin#1093
@@ -37803,6 +37808,10 @@ JENKINS-59522:jenkinsci/jenkins#25428
 JENKINS-59525:jenkinsci/subversion-plugin#1522
 JENKINS-59527:jenkinsci/workflow-cps-global-lib-plugin#375
 JENKINS-59529:jenkinsci/durable-task-plugin#464
+JENKINS-59534:jenkinsci/prometheus-plugin#870
+JENKINS-59535:jenkinsci/prometheus-plugin#871
+JENKINS-59536:jenkinsci/prometheus-plugin#872
+JENKINS-59537:jenkinsci/prometheus-plugin#873
 JENKINS-59538:jenkinsci/jenkins#20629
 JENKINS-59539:jenkinsci/jenkins#25429
 JENKINS-59540:jenkinsci/git-plugin#3477
@@ -37896,6 +37905,7 @@ JENKINS-59668:jenkinsci/durable-task-plugin#465
 JENKINS-59672:jenkinsci/jenkins#20642
 JENKINS-59673:jenkinsci/github-branch-source-plugin#1285
 JENKINS-59674:jenkinsci/workflow-cps-plugin#1546
+JENKINS-59675:jenkinsci/prometheus-plugin#874
 JENKINS-59676:jenkinsci/git-client-plugin#1603
 JENKINS-59678:jenkinsci/workflow-basic-steps-plugin#497
 JENKINS-59679:jenkinsci/jenkins#20643
@@ -37988,6 +37998,7 @@ JENKINS-59805:jenkinsci/jenkins#25437
 JENKINS-59806:jenkinsci/workflow-basic-steps-plugin#499
 JENKINS-59809:jenkinsci/ec2-plugin#1714
 JENKINS-59810:jenkinsci/kubernetes-plugin#2281
+JENKINS-59811:jenkinsci/prometheus-plugin#875
 JENKINS-59812:jenkinsci/job-config-history-plugin#549
 JENKINS-59813:jenkinsci/pipeline-maven-plugin#1243
 JENKINS-59814:jenkinsci/jenkins#25438
@@ -38085,6 +38096,7 @@ JENKINS-59960:jenkinsci/warnings-ng-plugin#2919
 JENKINS-59962:jenkinsci/durable-task-plugin#472
 JENKINS-59964:jenkinsci/jenkins#20674
 JENKINS-59965:jenkinsci/jenkins#20675
+JENKINS-59966:jenkinsci/prometheus-plugin#876
 JENKINS-59968:jenkinsci/workflow-aggregator-plugin#1102
 JENKINS-59969:jenkinsci/jenkins#20676
 JENKINS-59970:jenkinsci/branch-api-plugin#733
@@ -38105,6 +38117,7 @@ JENKINS-59986:jenkinsci/warnings-ng-plugin#2921
 JENKINS-59987:jenkinsci/jenkins#20677
 JENKINS-59989:jenkinsci/hpe-application-automation-tools-plugin#1382
 JENKINS-59990:jenkinsci/workflow-support-plugin#418
+JENKINS-59991:jenkinsci/prometheus-plugin#877
 JENKINS-59992:jenkinsci/jenkins#20678
 JENKINS-59993:jenkinsci/pipeline-model-definition-plugin#1398
 JENKINS-59994:jenkinsci/jenkins#25443
@@ -38478,6 +38491,7 @@ JENKINS-60564:jenkinsci/git-plugin#3503
 JENKINS-60566:jenkinsci/github-branch-source-plugin#1291
 JENKINS-60569:jenkinsci/pipeline-model-definition-plugin#1410
 JENKINS-60570:jenkinsci/docker-workflow-plugin#638
+JENKINS-60571:jenkinsci/prometheus-plugin#878
 JENKINS-60572:jenkinsci/jenkins#25458
 JENKINS-60573:jenkinsci/jenkins#20772
 JENKINS-60574:jenkinsci/kubernetes-plugin#2313
@@ -39024,6 +39038,7 @@ JENKINS-61407:jenkinsci/copyartifact-plugin#530
 JENKINS-61408:jenkinsci/git-plugin#3531
 JENKINS-61409:jenkinsci/remoting#1407
 JENKINS-61412:jenkinsci/plot-plugin#303
+JENKINS-61413:jenkinsci/prometheus-plugin#879
 JENKINS-61414:jenkinsci/workflow-aggregator-plugin#1140
 JENKINS-61415:jenkinsci/workflow-job-plugin#696
 JENKINS-61416:jenkinsci/git-client-plugin#1614
@@ -39167,6 +39182,7 @@ JENKINS-61696:jenkinsci/jenkins#11441
 JENKINS-61697:jenkinsci/workflow-aggregator-plugin#1146
 JENKINS-61698:jenkinsci/ec2-plugin#1751
 JENKINS-61699:jenkinsci/docker-plugin#1330
+JENKINS-61701:jenkinsci/prometheus-plugin#880
 JENKINS-61705:jenkinsci/blueocean-plugin#5049
 JENKINS-61707:jenkinsci/github-branch-source-plugin#1299
 JENKINS-61708:jenkinsci/remoting#1408
@@ -39364,6 +39380,7 @@ JENKINS-61976:jenkinsci/active-directory-plugin#594
 JENKINS-61977:jenkinsci/credentials-plugin#862
 JENKINS-61978:jenkinsci/active-directory-plugin#595
 JENKINS-61979:jenkinsci/credentials-plugin#863
+JENKINS-61980:jenkinsci/prometheus-plugin#881
 JENKINS-61982:jenkinsci/pipeline-build-step-plugin#221
 JENKINS-61985:jenkinsci/jenkins#11484
 JENKINS-61986:jenkinsci/jenkins#11485
@@ -39728,6 +39745,7 @@ JENKINS-62531:jenkinsci/workflow-basic-steps-plugin#510
 JENKINS-62533:jenkinsci/jenkins#11571
 JENKINS-62534:jenkinsci/git-plugin#3565
 JENKINS-62538:jenkinsci/workflow-multibranch-plugin#516
+JENKINS-62540:jenkinsci/prometheus-plugin#882
 JENKINS-62541:jenkinsci/hpe-application-automation-tools-plugin#1445
 JENKINS-62542:jenkinsci/hpe-application-automation-tools-plugin#1446
 JENKINS-62543:jenkinsci/jenkins#11572
@@ -39790,6 +39808,7 @@ JENKINS-62632:jenkinsci/cloudbees-folder-plugin#691
 JENKINS-62633:jenkinsci/code-coverage-api-plugin#868
 JENKINS-62634:jenkinsci/swarm-plugin#858
 JENKINS-62635:jenkinsci/jenkins#25501
+JENKINS-62636:jenkinsci/prometheus-plugin#883
 JENKINS-62637:jenkinsci/acceptance-test-harness#2538
 JENKINS-62638:jenkinsci/jira-plugin#1117
 JENKINS-62639:jenkinsci/plugin-pom#1333
@@ -39891,6 +39910,7 @@ JENKINS-62809:jenkinsci/ldap-plugin#535
 JENKINS-62810:jenkinsci/jenkins#11601
 JENKINS-62813:jenkinsci/workflow-cps-global-lib-plugin#382
 JENKINS-62814:jenkinsci/blueocean-plugin#5068
+JENKINS-62815:jenkinsci/prometheus-plugin#884
 JENKINS-62817:jenkinsci/promoted-builds-plugin#703
 JENKINS-62818:jenkinsci/warnings-ng-plugin#3008
 JENKINS-62819:jenkinsci/credentials-plugin#869
@@ -40059,6 +40079,7 @@ JENKINS-63123:jenkinsci/pipeline-model-definition-plugin#1433
 JENKINS-63125:jenkinsci/workflow-job-plugin#702
 JENKINS-63127:jenkinsci/ec2-plugin#1780
 JENKINS-63129:jenkinsci/jenkins#11624
+JENKINS-63132:jenkinsci/prometheus-plugin#885
 JENKINS-63139:jenkinsci/jenkins#11625
 JENKINS-63141:jenkinsci/lockable-resources-plugin#928
 JENKINS-63142:jenkinsci/ansible-tower-plugin#79
@@ -40611,6 +40632,7 @@ JENKINS-63994:jenkinsci/pipeline-maven-plugin#1266
 JENKINS-63995:jenkinsci/allure-plugin#496
 JENKINS-63996:jenkinsci/github-plugin#708
 JENKINS-63997:jenkinsci/jenkins#11780
+JENKINS-63998:jenkinsci/prometheus-plugin#886
 JENKINS-63999:jenkinsci/docker-plugin#1334
 JENKINS-64000:jenkinsci/git-plugin#3610
 JENKINS-64001:jenkinsci/workflow-aggregator-plugin#1217
@@ -40928,6 +40950,7 @@ JENKINS-64453:jenkinsci/workflow-aggregator-plugin#1226
 JENKINS-64454:jenkinsci/workflow-aggregator-plugin#1227
 JENKINS-64455:jenkinsci/ldap-plugin#538
 JENKINS-64456:jenkinsci/ldap-plugin#539
+JENKINS-64457:jenkinsci/prometheus-plugin#887
 JENKINS-64458:jenkinsci/jenkins#11857
 JENKINS-64459:jenkinsci/jenkins#11858
 JENKINS-64461:jenkinsci/gitlab-branch-source-plugin#686
@@ -41879,6 +41902,7 @@ JENKINS-66001:jenkinsci/workflow-support-plugin#421
 JENKINS-66002:jenkinsci/support-core-plugin#893
 JENKINS-66003:jenkinsci/support-core-plugin#894
 JENKINS-66004:jenkinsci/jenkins#12097
+JENKINS-66005:jenkinsci/prometheus-plugin#888
 JENKINS-66007:jenkinsci/saml-plugin#708
 JENKINS-66010:jenkinsci/ldap-plugin#553
 JENKINS-66014:jenkinsci/build-failure-analyzer-plugin#389
@@ -42314,6 +42338,7 @@ JENKINS-66781:jenkinsci/active-choices-plugin#798
 JENKINS-66782:jenkinsci/github-branch-source-plugin#1378
 JENKINS-66783:jenkinsci/active-choices-plugin#799
 JENKINS-66785:jenkinsci/lockable-resources-plugin#938
+JENKINS-66790:jenkinsci/prometheus-plugin#889
 JENKINS-66793:jenkinsci/agent-setup-plugin#139
 JENKINS-66795:jenkinsci/jenkins#12206
 JENKINS-66796:jenkinsci/workflow-aggregator-plugin#1273
@@ -42453,6 +42478,7 @@ JENKINS-67002:jenkinsci/jenkins#12229
 JENKINS-67005:jenkinsci/github-branch-source-plugin#1380
 JENKINS-67006:jenkinsci/schedule-build-plugin#476
 JENKINS-67007:jenkinsci/kubernetes-plugin#2495
+JENKINS-67009:jenkinsci/prometheus-plugin#890
 JENKINS-67010:jenkinsci/git-plugin#3693
 JENKINS-67011:jenkinsci/jenkins#12230
 JENKINS-67013:jenkinsci/workflow-cps-plugin#1612
@@ -44536,6 +44562,7 @@ JENKINS-70333:jenkinsci/kubernetes-plugin#2595
 JENKINS-70334:jenkinsci/jenkins#18421
 JENKINS-70335:jenkinsci/jenkins#18422
 JENKINS-70337:jenkinsci/jenkins#25654
+JENKINS-70338:jenkinsci/prometheus-plugin#891
 JENKINS-70340:jenkinsci/blueocean-plugin#5155
 JENKINS-70343:jenkinsci/jenkins#18423
 JENKINS-70345:jenkinsci/warnings-ng-plugin#3103
@@ -45886,6 +45913,7 @@ JENKINS-72441:jenkinsci/artifact-manager-s3-plugin#752
 JENKINS-72442:jenkinsci/credentials-plugin#947
 JENKINS-72443:jenkinsci/docker-workflow-plugin#713
 JENKINS-72444:jenkinsci/kubernetes-plugin#2675
+JENKINS-72446:jenkinsci/prometheus-plugin#892
 JENKINS-72447:jenkinsci/jenkins#18835
 JENKINS-72448:jenkinsci/coverage-plugin#607
 JENKINS-72449:jenkinsci/coverage-plugin#608
@@ -46430,6 +46458,7 @@ JENKINS-73291:jenkinsci/saml-plugin#743
 JENKINS-73292:jenkinsci/kubernetes-plugin#2702
 JENKINS-73293:jenkinsci/kubernetes-plugin#2703
 JENKINS-73294:jenkinsci/role-strategy-plugin#708
+JENKINS-73295:jenkinsci/prometheus-plugin#893
 JENKINS-73297:jenkinsci/git-forensics-plugin#1176
 JENKINS-73298:jenkinsci/prism-api-plugin#287
 JENKINS-73300:jenkinsci/jenkins#16456
@@ -46596,6 +46625,7 @@ JENKINS-73553:jenkinsci/docker-plugin#1350
 JENKINS-73554:jenkinsci/jenkins#16499
 JENKINS-73556:jenkinsci/active-choices-plugin#868
 JENKINS-73557:jenkinsci/jenkins#16500
+JENKINS-73558:jenkinsci/prometheus-plugin#894
 JENKINS-73559:jenkinsci/github-branch-source-plugin#1446
 JENKINS-73560:jenkinsci/postbuild-task-plugin#67
 JENKINS-73561:jenkinsci/docker-workflow-plugin#718
@@ -47484,6 +47514,7 @@ JENKINS-75465:jenkinsci/jenkins#16690
 JENKINS-75468:jenkinsci/jenkins#16691
 JENKINS-75471:jenkinsci/github-branch-source-plugin#1460
 JENKINS-75473:jenkinsci/jenkins#16692
+JENKINS-75474:jenkinsci/prometheus-plugin#895
 JENKINS-75476:jenkinsci/jenkins#16693
 JENKINS-75478:jenkinsci/warnings-ng-plugin#3174
 JENKINS-75479:jenkinsci/blueocean-plugin#5199
