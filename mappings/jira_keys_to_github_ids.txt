@@ -4263,8 +4263,11 @@ JENKINS-1687:jenkinsci/subversion-plugin#454
 JENKINS-1688:jenkinsci/warnings-ng-plugin#2182
 JENKINS-1689:jenkinsci/jenkins#24195
 JENKINS-1690:jenkinsci/subversion-plugin#455
+JENKINS-1693:jenkinsci/hudsontrayapp-plugin#5
+JENKINS-1694:jenkinsci/hudsontrayapp-plugin#6
 JENKINS-1695:jenkinsci/violations-plugin#121
 JENKINS-1696:jenkinsci/cvs-plugin#193
+JENKINS-1697:jenkinsci/hudsontrayapp-plugin#7
 JENKINS-1698:jenkinsci/junit-plugin#797
 JENKINS-1699:jenkinsci/subversion-plugin#456
 JENKINS-1700:jenkinsci/maven-plugin#637
@@ -5253,6 +5256,7 @@ JENKINS-2748:jenkinsci/jenkins#14101
 JENKINS-2749:jenkinsci/jenkins#14102
 JENKINS-2750:jenkinsci/jenkins#24419
 JENKINS-2751:jenkinsci/jenkins#24420
+JENKINS-2752:jenkinsci/performance-plugin#527
 JENKINS-2753:jenkinsci/jenkins#24421
 JENKINS-2754:jenkinsci/git-plugin#1842
 JENKINS-2755:jenkinsci/jenkins#24422
@@ -5781,6 +5785,7 @@ JENKINS-3294:jenkinsci/jenkins#14218
 JENKINS-3295:jenkinsci/hadoop-plugin#3
 JENKINS-3296:jenkinsci/ldapemail-plugin#3
 JENKINS-3297:jenkinsci/deploy-plugin#83
+JENKINS-3298:jenkinsci/performance-plugin#528
 JENKINS-3299:jenkinsci/maven-plugin#757
 JENKINS-3300:jenkinsci/jenkins#24521
 JENKINS-3302:jenkinsci/p4-plugin#343
@@ -6301,6 +6306,7 @@ JENKINS-3834:jenkinsci/build-publisher-plugin#22
 JENKINS-3835:jenkinsci/active-directory-plugin#293
 JENKINS-3836:jenkinsci/maven-plugin#797
 JENKINS-3837:jenkinsci/jenkins#14335
+JENKINS-3838:jenkinsci/performance-plugin#529
 JENKINS-3839:jenkinsci/jenkins#18849
 JENKINS-3840:jenkinsci/jenkins#24550
 JENKINS-3841:jenkinsci/jenkins#18850
@@ -6461,6 +6467,7 @@ JENKINS-3997:jenkinsci/jenkins#18900
 JENKINS-3998:jenkinsci/warnings-ng-plugin#2244
 JENKINS-3999:jenkinsci/sonarqube-plugin#27
 JENKINS-4000:jenkinsci/jenkins#18901
+JENKINS-4001:jenkinsci/performance-plugin#530
 JENKINS-4002:jenkinsci/jenkins#18902
 JENKINS-4003:jenkinsci/warnings-ng-plugin#2245
 JENKINS-4004:jenkinsci/matrix-project-plugin#367
@@ -6834,6 +6841,7 @@ JENKINS-4384:jenkinsci/join-plugin#30
 JENKINS-4385:jenkinsci/clearcase-plugin#188
 JENKINS-4386:jenkinsci/clearcase-plugin#189
 JENKINS-4387:jenkinsci/subversion-plugin#611
+JENKINS-4388:jenkinsci/performance-plugin#531
 JENKINS-4389:jenkinsci/claim-plugin#433
 JENKINS-4390:jenkinsci/jenkins#19016
 JENKINS-4391:jenkinsci/ci-game-plugin#74
@@ -7132,6 +7140,7 @@ JENKINS-4693:jenkinsci/maven-plugin#852
 JENKINS-4694:jenkinsci/findbugs-plugin#97
 JENKINS-4695:jenkinsci/starteam-plugin#18
 JENKINS-4697:jenkinsci/rubymetrics-plugin#45
+JENKINS-4698:jenkinsci/performance-plugin#532
 JENKINS-4699:jenkinsci/clearcase-plugin#211
 JENKINS-4700:jenkinsci/warnings-ng-plugin#2263
 JENKINS-4701:jenkinsci/m2-extra-steps-plugin#8
@@ -7295,6 +7304,7 @@ JENKINS-4860:jenkinsci/viewVC-plugin#10
 JENKINS-4861:jenkinsci/maven-plugin#862
 JENKINS-4862:jenkinsci/subversion-plugin#629
 JENKINS-4863:jenkinsci/checkstyle-plugin#32
+JENKINS-4864:jenkinsci/performance-plugin#533
 JENKINS-4865:jenkinsci/nabaztag-plugin#2
 JENKINS-4866:jenkinsci/nabaztag-plugin#3
 JENKINS-4867:jenkinsci/sloccount-plugin#114
@@ -7628,6 +7638,7 @@ JENKINS-5220:jenkinsci/jenkins#19240
 JENKINS-5221:jenkinsci/email-ext-plugin#688
 JENKINS-5222:jenkinsci/clearcase-plugin#226
 JENKINS-5223:jenkinsci/remoting#972
+JENKINS-5224:jenkinsci/performance-plugin#534
 JENKINS-5225:jenkinsci/checkstyle-plugin#33
 JENKINS-5226:jenkinsci/email-ext-plugin#689
 JENKINS-5227:jenkinsci/clearcase-plugin#227
@@ -8860,6 +8871,7 @@ JENKINS-6525:jenkinsci/maven-plugin#929
 JENKINS-6526:jenkinsci/p4-plugin#423
 JENKINS-6527:jenkinsci/email-ext-plugin#714
 JENKINS-6528:jenkinsci/jenkins#19566
+JENKINS-6529:jenkinsci/performance-plugin#535
 JENKINS-6530:jenkinsci/maven-plugin#930
 JENKINS-6531:jenkinsci/jenkins#19567
 JENKINS-6532:jenkinsci/warnings-ng-plugin#2311
@@ -9322,6 +9334,7 @@ JENKINS-7004:jenkinsci/jenkins#19694
 JENKINS-7005:jenkinsci/subversion-plugin#714
 JENKINS-7006:jenkinsci/ssh-agents-plugin#683
 JENKINS-7007:jenkinsci/jenkins#24675
+JENKINS-7008:jenkinsci/performance-plugin#536
 JENKINS-7009:jenkinsci/subversion-plugin#715
 JENKINS-7010:jenkinsci/promoted-builds-plugin#364
 JENKINS-7011:jenkinsci/p4-plugin#436
@@ -16568,6 +16581,7 @@ JENKINS-14811:jenkinsci/jenkins#12887
 JENKINS-14812:jenkinsci/scm-sync-configuration-plugin#125
 JENKINS-14813:jenkinsci/jenkins#12888
 JENKINS-14814:jenkinsci/jenkins#12889
+JENKINS-14815:jenkinsci/play-plugin#15
 JENKINS-14816:jenkinsci/jenkins#12890
 JENKINS-14817:jenkinsci/config-file-provider-plugin#465
 JENKINS-14818:jenkinsci/downstream-buildview-plugin#33
@@ -20939,6 +20953,7 @@ JENKINS-19273:jenkinsci/jenkins#14858
 JENKINS-19274:jenkinsci/ws-cleanup-plugin#309
 JENKINS-19275:jenkinsci/jenkins#14859
 JENKINS-19276:jenkinsci/parameterized-trigger-plugin#573
+JENKINS-19278:jenkinsci/play-plugin#16
 JENKINS-19279:jenkinsci/publish-over-ssh-plugin#480
 JENKINS-19280:jenkinsci/job-dsl-plugin#1687
 JENKINS-19281:jenkinsci/jenkins#14860
@@ -32055,6 +32070,8 @@ JENKINS-30533:jenkinsci/docker-build-step-plugin#147
 JENKINS-30534:jenkinsci/fitnesse-plugin#93
 JENKINS-30535:jenkinsci/jenkins#21410
 JENKINS-30537:jenkinsci/docker-slaves-plugin#39
+JENKINS-30538:jenkinsci/docker-slaves-plugin#65
+JENKINS-30539:jenkinsci/docker-slaves-plugin#66
 JENKINS-30541:jenkinsci/job-dsl-plugin#1897
 JENKINS-30542:jenkinsci/job-dsl-plugin#1898
 JENKINS-30543:jenkinsci/job-dsl-plugin#1899
@@ -33014,6 +33031,7 @@ JENKINS-31525:jenkinsci/jenkins#24931
 JENKINS-31526:jenkinsci/delivery-pipeline-plugin#204
 JENKINS-31526:jenkinsci/delivery-pipeline-plugin#504
 JENKINS-31527:jenkinsci/jenkins-multijob-plugin#594
+JENKINS-31528:jenkinsci/play-plugin#17
 JENKINS-31529:jenkinsci/sauce-ondemand-plugin#377
 JENKINS-31530:jenkinsci/jenkins#21567
 JENKINS-31531:jenkinsci/job-dsl-plugin#1922
@@ -33335,6 +33353,7 @@ JENKINS-31847:jenkinsci/jenkins#21612
 JENKINS-31848:jenkinsci/build-failure-analyzer-plugin#280
 JENKINS-31849:jenkinsci/active-choices-plugin#620
 JENKINS-31850:jenkinsci/jenkins#21613
+JENKINS-31851:jenkinsci/play-plugin#18
 JENKINS-31852:jenkinsci/jenkins#24939
 JENKINS-31853:jenkinsci/job-dsl-plugin#1949
 JENKINS-31854:jenkinsci/maven-repository-plugin#131
