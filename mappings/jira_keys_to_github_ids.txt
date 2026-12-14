@@ -4257,6 +4257,7 @@ JENKINS-1680:jenkinsci/jenkins#24192
 JENKINS-1681:jenkinsci/p4-plugin#313
 JENKINS-1682:jenkinsci/jenkins#24193
 JENKINS-1683:jenkinsci/mercurial-plugin#322
+JENKINS-1684:jenkinsci/matrix-auth-plugin#196
 JENKINS-1685:jenkinsci/jenkins#24194
 JENKINS-1686:jenkinsci/join-plugin#26
 JENKINS-1687:jenkinsci/subversion-plugin#454
@@ -6048,6 +6049,7 @@ JENKINS-3565:jenkinsci/synergy_scm-plugin#20
 JENKINS-3566:jenkinsci/cobertura-plugin#276
 JENKINS-3567:jenkinsci/cobertura-plugin#277
 JENKINS-3568:jenkinsci/ftppublisher-plugin#6
+JENKINS-3569:jenkinsci/matrix-auth-plugin#197
 JENKINS-3570:jenkinsci/release-plugin#53
 JENKINS-3571:jenkinsci/promoted-builds-plugin#340
 JENKINS-3572:jenkinsci/url-change-trigger-plugin#5
@@ -6293,6 +6295,7 @@ JENKINS-3820:jenkinsci/jenkins#14330
 JENKINS-3821:jenkinsci/maven-plugin#796
 JENKINS-3822:jenkinsci/jenkins#14331
 JENKINS-3823:jenkinsci/jenkins#14332
+JENKINS-3824:jenkinsci/matrix-auth-plugin#198
 JENKINS-3825:jenkinsci/jenkins#14333
 JENKINS-3826:jenkinsci/junit-plugin#833
 JENKINS-3827:jenkinsci/jenkins#24548
@@ -6734,6 +6737,7 @@ JENKINS-4271:jenkinsci/mercurial-plugin#346
 JENKINS-4272:jenkinsci/jenkins#18989
 JENKINS-4273:jenkinsci/dependency-analyzer-plugin#5
 JENKINS-4274:jenkinsci/warnings-ng-plugin#2252
+JENKINS-4276:jenkinsci/matrix-auth-plugin#199
 JENKINS-4277:jenkinsci/dependency-analyzer-plugin#6
 JENKINS-4278:jenkinsci/jenkins#24589
 JENKINS-4279:jenkinsci/active-directory-plugin#298
@@ -7685,6 +7689,8 @@ JENKINS-5272:jenkinsci/jenkins#19253
 JENKINS-5273:jenkinsci/maven-plugin#879
 JENKINS-5274:jenkinsci/secret-plugin#3
 JENKINS-5276:jenkinsci/p4-plugin#378
+JENKINS-5277:jenkinsci/matrix-auth-plugin#200
+JENKINS-5278:jenkinsci/matrix-auth-plugin#201
 JENKINS-5279:jenkinsci/template-project-plugin#43
 JENKINS-5280:jenkinsci/maven-plugin#880
 JENKINS-5281:jenkinsci/maven-plugin#881
@@ -9428,6 +9434,7 @@ JENKINS-7099:jenkinsci/dashboard-view-plugin#475
 JENKINS-7100:jenkinsci/jenkins#19721
 JENKINS-7101:jenkinsci/clearcase-plugin#286
 JENKINS-7102:jenkinsci/git-plugin#1935
+JENKINS-7103:jenkinsci/matrix-auth-plugin#202
 JENKINS-7104:jenkinsci/clearcase-plugin#287
 JENKINS-7105:jenkinsci/sonarqube-plugin#52
 JENKINS-7106:jenkinsci/warnings-ng-plugin#2322
@@ -11908,6 +11915,7 @@ JENKINS-9770:jenkinsci/maven-plugin#1092
 JENKINS-9771:jenkinsci/ldap-plugin#407
 JENKINS-9772:jenkinsci/radiatorview-plugin#46
 JENKINS-9773:jenkinsci/ec2-plugin#1219
+JENKINS-9774:jenkinsci/matrix-auth-plugin#203
 JENKINS-9775:jenkinsci/jenkins#15853
 JENKINS-9777:jenkinsci/jenkins#15854
 JENKINS-9778:jenkinsci/jenkins-clone-workspace-scm-plugin#98
@@ -12800,6 +12808,7 @@ JENKINS-10866:jenkinsci/subversion-plugin#833
 JENKINS-10868:jenkinsci/matrix-project-plugin#469
 JENKINS-10869:jenkinsci/jenkins#16070
 JENKINS-10870:jenkinsci/fitnesse-plugin#54
+JENKINS-10871:jenkinsci/matrix-auth-plugin#204
 JENKINS-10872:jenkinsci/testlink-plugin#82
 JENKINS-10873:jenkinsci/remoting#1037
 JENKINS-10874:jenkinsci/clearcase-plugin#349
@@ -13140,6 +13149,7 @@ JENKINS-11271:jenkinsci/deploy-plugin#115
 JENKINS-11272:jenkinsci/junit-plugin#904
 JENKINS-11273:jenkinsci/urltrigger-plugin#201
 JENKINS-11274:jenkinsci/join-plugin#55
+JENKINS-11275:jenkinsci/matrix-auth-plugin#205
 JENKINS-11276:jenkinsci/confluence-publisher-plugin#166
 JENKINS-11277:jenkinsci/maven-plugin#1155
 JENKINS-11278:jenkinsci/subversion-plugin#857
@@ -15343,6 +15353,7 @@ JENKINS-13556:jenkinsci/walldisplay-plugin#68
 JENKINS-13557:jenkinsci/subversion-plugin#914
 JENKINS-13558:jenkinsci/ircbot-plugin#362
 JENKINS-13559:jenkinsci/android-emulator-plugin#374
+JENKINS-13560:jenkinsci/matrix-auth-plugin#206
 JENKINS-13561:jenkinsci/postbuildscript-plugin#300
 JENKINS-13562:jenkinsci/jenkins#12652
 JENKINS-13563:jenkinsci/email-ext-plugin#803
@@ -16332,6 +16343,7 @@ JENKINS-14559:jenkinsci/jenkins#12844
 JENKINS-14560:jenkinsci/promoted-builds-plugin#453
 JENKINS-14561:jenkinsci/promoted-builds-plugin#454
 JENKINS-14562:jenkinsci/gradle-plugin#725
+JENKINS-14563:jenkinsci/matrix-auth-plugin#207
 JENKINS-14564:jenkinsci/scm-sync-configuration-plugin#118
 JENKINS-14565:jenkinsci/build-pipeline-plugin#193
 JENKINS-14566:jenkinsci/scm-sync-configuration-plugin#119
@@ -17220,6 +17232,7 @@ JENKINS-15460:jenkinsci/dashboard-view-plugin#523
 JENKINS-15461:jenkinsci/build-flow-plugin#104
 JENKINS-15462:jenkinsci/jenkins-multijob-plugin#432
 JENKINS-15463:jenkinsci/jacoco-plugin#323
+JENKINS-15464:jenkinsci/matrix-auth-plugin#208
 JENKINS-15465:jenkinsci/jenkins#13013
 JENKINS-15466:jenkinsci/jenkins#13014
 JENKINS-15467:jenkinsci/jenkins#13015
@@ -17532,6 +17545,7 @@ JENKINS-15778:jenkinsci/subversion-plugin#978
 JENKINS-15779:jenkinsci/ivy-plugin#199
 JENKINS-15780:jenkinsci/extended-choice-parameter-plugin#171
 JENKINS-15781:jenkinsci/secret-plugin#6
+JENKINS-15782:jenkinsci/matrix-auth-plugin#209
 JENKINS-15783:jenkinsci/email-ext-plugin#850
 JENKINS-15784:jenkinsci/jenkins#13089
 JENKINS-15786:jenkinsci/jenkins#13090
@@ -18800,6 +18814,7 @@ JENKINS-17077:jenkinsci/jenkins#24823
 JENKINS-17078:jenkinsci/jenkins#14369
 JENKINS-17079:jenkinsci/jenkins#14370
 JENKINS-17080:jenkinsci/jenkins#14371
+JENKINS-17081:jenkinsci/matrix-auth-plugin#210
 JENKINS-17082:jenkinsci/agent-status-plugin#10
 JENKINS-17083:jenkinsci/git-plugin#2245
 JENKINS-17084:jenkinsci/jenkins#14372
@@ -19475,6 +19490,7 @@ JENKINS-17760:jenkinsci/jenkow-plugin#67
 JENKINS-17761:jenkinsci/ws-cleanup-plugin#303
 JENKINS-17762:jenkinsci/warnings-ng-plugin#2455
 JENKINS-17763:jenkinsci/git-plugin#2276
+JENKINS-17764:jenkinsci/matrix-auth-plugin#211
 JENKINS-17765:jenkinsci/m2release-plugin#310
 JENKINS-17766:jenkinsci/managed-scripts-plugin#50
 JENKINS-17767:jenkinsci/warnings-ng-plugin#2456
@@ -20185,6 +20201,7 @@ JENKINS-18489:jenkinsci/ccm-plugin#21
 JENKINS-18490:jenkinsci/build-pipeline-plugin#220
 JENKINS-18491:jenkinsci/job-dsl-plugin#1676
 JENKINS-18492:jenkinsci/job-dsl-plugin#1677
+JENKINS-18493:jenkinsci/matrix-auth-plugin#212
 JENKINS-18494:jenkinsci/avatar-plugin#42
 JENKINS-18495:jenkinsci/jenkins#14681
 JENKINS-18496:jenkinsci/managed-scripts-plugin#54
@@ -21656,6 +21673,7 @@ JENKINS-19994:jenkinsci/git-plugin#2331
 JENKINS-19995:jenkinsci/git-plugin#2332
 JENKINS-19996:jenkinsci/jenkins#15006
 JENKINS-19997:jenkinsci/git-plugin#2333
+JENKINS-19998:jenkinsci/matrix-auth-plugin#213
 JENKINS-19999:jenkinsci/ownership-plugin#127
 JENKINS-20000:jenkinsci/jenkins#15007
 JENKINS-20001:jenkinsci/envinject-plugin#472
@@ -22165,6 +22183,7 @@ JENKINS-20517:jenkinsci/delivery-pipeline-plugin#374
 JENKINS-20517:jenkinsci/delivery-pipeline-plugin#74
 JENKINS-20518:jenkinsci/github-plugin#497
 JENKINS-20519:jenkinsci/jenkins#15109
+JENKINS-20520:jenkinsci/matrix-auth-plugin#214
 JENKINS-20521:jenkinsci/run-condition-plugin#158
 JENKINS-20522:jenkinsci/view-job-filters-plugin#148
 JENKINS-20523:jenkinsci/cloudbees-folder-plugin#563
@@ -22740,6 +22759,7 @@ JENKINS-21089:jenkinsci/jenkins#15236
 JENKINS-21090:jenkinsci/shiningpanda-plugin#29
 JENKINS-21091:jenkinsci/p4-plugin#646
 JENKINS-21092:jenkinsci/jenkins#15237
+JENKINS-21093:jenkinsci/matrix-auth-plugin#215
 JENKINS-21094:jenkinsci/xunit-plugin#331
 JENKINS-21095:jenkinsci/plot-plugin#242
 JENKINS-21096:jenkinsci/scm-sync-configuration-plugin#174
@@ -23427,6 +23447,7 @@ JENKINS-21787:jenkinsci/template-project-plugin#57
 JENKINS-21788:jenkinsci/cloudbees-folder-plugin#568
 JENKINS-21789:jenkinsci/p4-plugin#655
 JENKINS-21790:jenkinsci/jenkins#22878
+JENKINS-21791:jenkinsci/matrix-auth-plugin#216
 JENKINS-21792:jenkinsci/jenkins#22879
 JENKINS-21793:jenkinsci/statusmonitor-plugin#41
 JENKINS-21794:jenkinsci/email-ext-plugin#1005
@@ -23482,6 +23503,7 @@ JENKINS-21844:jenkinsci/agent-setup-plugin#106
 JENKINS-21845:jenkinsci/git-plugin#2421
 JENKINS-21846:jenkinsci/xcode-plugin#251
 JENKINS-21846:jenkinsci/xcode-plugin#460
+JENKINS-21847:jenkinsci/matrix-auth-plugin#217
 JENKINS-21848:jenkinsci/vs-code-metrics-plugin#8
 JENKINS-21849:jenkinsci/subversion-plugin#1108
 JENKINS-21850:jenkinsci/claim-plugin#459
@@ -23490,6 +23512,7 @@ JENKINS-21852:jenkinsci/crowd2-plugin#271
 JENKINS-21853:jenkinsci/jenkins#22891
 JENKINS-21854:jenkinsci/build-failure-analyzer-plugin#236
 JENKINS-21855:jenkinsci/jenkins#22892
+JENKINS-21856:jenkinsci/matrix-auth-plugin#218
 JENKINS-21857:jenkinsci/teamconcert-plugin#59
 JENKINS-21858:jenkinsci/dependency-check-plugin#237
 JENKINS-21859:jenkinsci/jacoco-plugin#381
@@ -23613,6 +23636,7 @@ JENKINS-21977:jenkinsci/jenkins#22911
 JENKINS-21978:jenkinsci/git-plugin#2431
 JENKINS-21979:jenkinsci/buckminster-plugin#40
 JENKINS-21980:jenkinsci/git-plugin#2432
+JENKINS-21981:jenkinsci/matrix-auth-plugin#219
 JENKINS-21982:jenkinsci/jslint-jenkins-plugin#6
 JENKINS-21983:jenkinsci/copy-to-slave-plugin#42
 JENKINS-21984:jenkinsci/jenkins#22912
@@ -23782,6 +23806,7 @@ JENKINS-22148:jenkinsci/p4-plugin#660
 JENKINS-22149:jenkinsci/cygpath-plugin#11
 JENKINS-22150:jenkinsci/template-project-plugin#58
 JENKINS-22151:jenkinsci/job-dsl-plugin#1707
+JENKINS-22152:jenkinsci/matrix-auth-plugin#220
 JENKINS-22153:jenkinsci/confluence-publisher-plugin#188
 JENKINS-22154:jenkinsci/email-ext-plugin#1010
 JENKINS-22155:jenkinsci/gerrit-trigger-plugin#666
@@ -24261,6 +24286,7 @@ JENKINS-22629:jenkinsci/envinject-plugin#483
 JENKINS-22630:jenkinsci/thin-backup-plugin#327
 JENKINS-22631:jenkinsci/jenkins#23022
 JENKINS-22632:jenkinsci/promoted-builds-plugin#530
+JENKINS-22633:jenkinsci/matrix-auth-plugin#221
 JENKINS-22634:jenkinsci/gerrit-trigger-plugin#672
 JENKINS-22635:jenkinsci/delivery-pipeline-plugin#104
 JENKINS-22635:jenkinsci/delivery-pipeline-plugin#404
@@ -24851,6 +24877,7 @@ JENKINS-23217:jenkinsci/ssh-agents-plugin#771
 JENKINS-23218:jenkinsci/jenkins#23140
 JENKINS-23219:jenkinsci/selected-tests-executor-plugin#7
 JENKINS-23220:jenkinsci/valgrind-plugin#41
+JENKINS-23221:jenkinsci/matrix-auth-plugin#222
 JENKINS-23222:jenkinsci/jenkins#23141
 JENKINS-23223:jenkinsci/jenkins#23142
 JENKINS-23224:jenkinsci/patch-parameter-plugin#10
@@ -24924,12 +24951,14 @@ JENKINS-23293:jenkinsci/leastload-plugin#26
 JENKINS-23294:jenkinsci/jenkins#23159
 JENKINS-23295:jenkinsci/walldisplay-plugin#114
 JENKINS-23296:jenkinsci/tap-plugin#129
+JENKINS-23297:jenkinsci/matrix-auth-plugin#223
 JENKINS-23298:jenkinsci/disk-usage-plugin#211
 JENKINS-23299:jenkinsci/git-plugin#2483
 JENKINS-23300:jenkinsci/build-with-parameters-plugin#41
 JENKINS-23301:jenkinsci/docker-plugin#1209
 JENKINS-23302:jenkinsci/jenkins#23160
 JENKINS-23303:jenkinsci/hpe-application-automation-tools-plugin#769
+JENKINS-23304:jenkinsci/matrix-auth-plugin#224
 JENKINS-23305:jenkinsci/jenkins#23161
 JENKINS-23306:jenkinsci/radiatorview-plugin#63
 JENKINS-23308:jenkinsci/copy-to-slave-plugin#45
@@ -25262,6 +25291,7 @@ JENKINS-23630:jenkinsci/mask-passwords-plugin#128
 JENKINS-23631:jenkinsci/jenkins#23223
 JENKINS-23632:jenkinsci/jenkins#23224
 JENKINS-23633:jenkinsci/jenkins#23225
+JENKINS-23634:jenkinsci/matrix-auth-plugin#225
 JENKINS-23635:jenkinsci/tasks-plugin#68
 JENKINS-23636:jenkinsci/jenkins#23226
 JENKINS-23637:jenkinsci/nunit-plugin#232
@@ -25432,6 +25462,7 @@ JENKINS-23801:jenkinsci/naginator-plugin#232
 JENKINS-23802:jenkinsci/git-client-plugin#1448
 JENKINS-23803:jenkinsci/sauce-ondemand-plugin#333
 JENKINS-23804:jenkinsci/sauce-ondemand-plugin#334
+JENKINS-23805:jenkinsci/matrix-auth-plugin#226
 JENKINS-23806:jenkinsci/scm-sync-configuration-plugin#192
 JENKINS-23807:jenkinsci/job-import-plugin#104
 JENKINS-23809:jenkinsci/job-import-plugin#105
@@ -25465,6 +25496,7 @@ JENKINS-23840:jenkinsci/jenkins#23262
 JENKINS-23841:jenkinsci/simple-parameterized-builds-report-plugin#12
 JENKINS-23842:jenkinsci/jenkins#23263
 JENKINS-23843:jenkinsci/jenkins#23264
+JENKINS-23844:jenkinsci/matrix-auth-plugin#227
 JENKINS-23845:jenkinsci/bitbucket-oauth-plugin#35
 JENKINS-23846:jenkinsci/maven-plugin#1430
 JENKINS-23847:jenkinsci/jenkins#23265
@@ -25592,6 +25624,7 @@ JENKINS-23971:jenkinsci/jenkins#23295
 JENKINS-23972:jenkinsci/ec2-plugin#1342
 JENKINS-23973:jenkinsci/release-plugin#112
 JENKINS-23974:jenkinsci/p4-plugin#684
+JENKINS-23975:jenkinsci/matrix-auth-plugin#228
 JENKINS-23976:jenkinsci/copyartifact-plugin#427
 JENKINS-23977:jenkinsci/promoted-builds-plugin#536
 JENKINS-23978:jenkinsci/build-failure-analyzer-plugin#245
@@ -25752,6 +25785,7 @@ JENKINS-24130:jenkinsci/envinject-plugin#490
 JENKINS-24131:jenkinsci/subversion-plugin#1155
 JENKINS-24132:jenkinsci/msbuild-plugin#336
 JENKINS-24133:jenkinsci/git-plugin#2510
+JENKINS-24134:jenkinsci/matrix-auth-plugin#229
 JENKINS-24135:jenkinsci/groovyaxis-plugin#5
 JENKINS-24136:jenkinsci/mercurial-plugin#515
 JENKINS-24137:jenkinsci/appaloosa-plugin#20
@@ -26479,6 +26513,7 @@ JENKINS-24874:jenkinsci/xcode-plugin#469
 JENKINS-24875:jenkinsci/build-flow-plugin#197
 JENKINS-24876:jenkinsci/deploy-plugin#147
 JENKINS-24877:jenkinsci/ssh-agents-plugin#774
+JENKINS-24878:jenkinsci/matrix-auth-plugin#230
 JENKINS-24879:jenkinsci/git-plugin#2536
 JENKINS-24880:jenkinsci/git-plugin#2537
 JENKINS-24881:jenkinsci/scm-sync-configuration-plugin#201
@@ -26613,6 +26648,7 @@ JENKINS-25008:jenkinsci/embeddable-build-status-plugin#474
 JENKINS-25009:jenkinsci/job-dsl-plugin#1744
 JENKINS-25010:jenkinsci/fitnesse-plugin#83
 JENKINS-25011:jenkinsci/promoted-builds-plugin#544
+JENKINS-25012:jenkinsci/matrix-auth-plugin#231
 JENKINS-25013:jenkinsci/git-plugin#2543
 JENKINS-25016:jenkinsci/rtc-plugin#37
 JENKINS-25017:jenkinsci/flexible-publish-plugin#45
@@ -28412,6 +28448,7 @@ JENKINS-26820:jenkinsci/jenkins#23846
 JENKINS-26821:jenkinsci/jclouds-plugin#295
 JENKINS-26822:jenkinsci/plugin-usage-plugin#128
 JENKINS-26823:jenkinsci/cobertura-plugin#388
+JENKINS-26824:jenkinsci/matrix-auth-plugin#232
 JENKINS-26825:jenkinsci/job-dsl-plugin#1768
 JENKINS-26826:jenkinsci/job-dsl-plugin#1769
 JENKINS-26827:jenkinsci/summary_report-plugin#56
@@ -28499,6 +28536,7 @@ JENKINS-26913:jenkinsci/warnings-ng-plugin#2527
 JENKINS-26914:jenkinsci/android-emulator-plugin#466
 JENKINS-26915:jenkinsci/saltstack-plugin#150
 JENKINS-26916:jenkinsci/jenkins#20860
+JENKINS-26917:jenkinsci/matrix-auth-plugin#233
 JENKINS-26918:jenkinsci/groovy-postbuild-plugin#147
 JENKINS-26919:jenkinsci/workflow-aggregator-plugin#202
 JENKINS-26921:jenkinsci/buildgraph-view-plugin#56
@@ -30245,6 +30283,7 @@ JENKINS-28664:jenkinsci/active-directory-plugin#452
 JENKINS-28665:jenkinsci/ec2-plugin#1391
 JENKINS-28666:jenkinsci/docker-traceability-plugin#39
 JENKINS-28667:jenkinsci/remoting#1126
+JENKINS-28668:jenkinsci/matrix-auth-plugin#234
 JENKINS-28669:jenkinsci/dry-plugin#33
 JENKINS-28670:jenkinsci/valgrind-plugin#50
 JENKINS-28671:jenkinsci/perfpublisher-plugin#83
@@ -30818,6 +30857,7 @@ JENKINS-29244:jenkinsci/email-ext-plugin#1096
 JENKINS-29245:jenkinsci/starteam-plugin#37
 JENKINS-29246:jenkinsci/cluster-stats-plugin#7
 JENKINS-29247:jenkinsci/mstest-plugin#67
+JENKINS-29248:jenkinsci/matrix-auth-plugin#235
 JENKINS-29249:jenkinsci/email-ext-plugin#1097
 JENKINS-29250:jenkinsci/sectioned-view-plugin#119
 JENKINS-29251:jenkinsci/test-stability-plugin#13
@@ -30872,6 +30912,7 @@ JENKINS-29298:jenkinsci/job-dsl-plugin#1838
 JENKINS-29299:jenkinsci/gradle-jpi-plugin#569
 JENKINS-29300:jenkinsci/jenkins#21254
 JENKINS-29301:jenkinsci/git-client-plugin#1483
+JENKINS-29302:jenkinsci/matrix-auth-plugin#236
 JENKINS-29303:jenkinsci/skype-plugin#6
 JENKINS-29304:jenkinsci/repository-connector-plugin#84
 JENKINS-29305:jenkinsci/flexible-publish-plugin#51
@@ -31062,6 +31103,7 @@ JENKINS-29523:jenkinsci/packaging#577
 JENKINS-29524:jenkinsci/jenkins#21283
 JENKINS-29525:jenkinsci/jenkins#21284
 JENKINS-29526:jenkinsci/jenkins#21285
+JENKINS-29527:jenkinsci/matrix-auth-plugin#237
 JENKINS-29528:jenkinsci/s3-plugin#413
 JENKINS-29529:jenkinsci/lockable-resources-plugin#832
 JENKINS-29530:jenkinsci/job-dsl-plugin#1852
@@ -31151,6 +31193,7 @@ JENKINS-29613:jenkinsci/junit-plugin#993
 JENKINS-29614:jenkinsci/sloccount-plugin#157
 JENKINS-29615:jenkinsci/build-token-root-plugin#232
 JENKINS-29616:jenkinsci/remoting#1129
+JENKINS-29617:jenkinsci/matrix-auth-plugin#238
 JENKINS-29618:jenkinsci/jenkins#21305
 JENKINS-29619:jenkinsci/docker-custom-build-environment-plugin#96
 JENKINS-29620:jenkinsci/build-pipeline-plugin#319
@@ -31345,6 +31388,7 @@ JENKINS-29811:jenkinsci/envinject-plugin#531
 JENKINS-29812:jenkinsci/copyartifact-plugin#464
 JENKINS-29813:jenkinsci/git-client-plugin#1487
 JENKINS-29814:jenkinsci/semantic-versioning-plugin#63
+JENKINS-29815:jenkinsci/matrix-auth-plugin#239
 JENKINS-29816:jenkinsci/token-macro-plugin#329
 JENKINS-29817:jenkinsci/envinject-plugin#532
 JENKINS-29818:jenkinsci/p4-plugin#842
@@ -32030,6 +32074,7 @@ JENKINS-30491:jenkinsci/workflow-aggregator-plugin#311
 JENKINS-30492:jenkinsci/workflow-aggregator-plugin#312
 JENKINS-30493:jenkinsci/job-dsl-plugin#1891
 JENKINS-30494:jenkinsci/job-node-stalker-plugin#10
+JENKINS-30495:jenkinsci/matrix-auth-plugin#240
 JENKINS-30496:jenkinsci/windows-slaves-plugin#69
 JENKINS-30497:jenkinsci/job-dsl-plugin#1892
 JENKINS-30498:jenkinsci/packaging#584
@@ -32627,6 +32672,7 @@ JENKINS-31089:jenkinsci/jenkins#21498
 JENKINS-31090:jenkinsci/subversion-plugin#1316
 JENKINS-31091:jenkinsci/promoted-builds-plugin#580
 JENKINS-31092:jenkinsci/active-directory-plugin#460
+JENKINS-31093:jenkinsci/matrix-auth-plugin#241
 JENKINS-31094:jenkinsci/jenkins#21499
 JENKINS-31095:jenkinsci/jenkins#21500
 JENKINS-31096:jenkinsci/durable-task-plugin#339
@@ -33133,6 +33179,7 @@ JENKINS-31625:jenkinsci/active-choices-plugin#619
 JENKINS-31626:jenkinsci/jira-plugin#949
 JENKINS-31627:jenkinsci/build-timeout-plugin#292
 JENKINS-31628:jenkinsci/sonarqube-plugin#100
+JENKINS-31629:jenkinsci/matrix-auth-plugin#242
 JENKINS-31630:jenkinsci/jenkins#21590
 JENKINS-31631:jenkinsci/jenkins#21591
 JENKINS-31632:jenkinsci/docker-build-publish-plugin#152
@@ -33362,6 +33409,7 @@ JENKINS-31856:jenkinsci/flowdock-plugin#30
 JENKINS-31857:jenkinsci/maven-plugin#1525
 JENKINS-31858:jenkinsci/gerrit-trigger-plugin#762
 JENKINS-31859:jenkinsci/build-pipeline-plugin#338
+JENKINS-31860:jenkinsci/matrix-auth-plugin#243
 JENKINS-31861:jenkinsci/docker-custom-build-environment-plugin#114
 JENKINS-31862:jenkinsci/p4-plugin#883
 JENKINS-31863:jenkinsci/credentials-plugin#709
@@ -33969,6 +34017,7 @@ JENKINS-32502:jenkinsci/job-dsl-plugin#1971
 JENKINS-32503:jenkinsci/jenkins#21698
 JENKINS-32504:jenkinsci/jira-plugin#958
 JENKINS-32505:jenkinsci/maven-repository-plugin#134
+JENKINS-32506:jenkinsci/matrix-auth-plugin#244
 JENKINS-32507:jenkinsci/zephyr-enterprise-test-management-plugin#49
 JENKINS-32508:jenkinsci/workflow-aggregator-plugin#392
 JENKINS-32509:jenkinsci/jenkins#21699
@@ -34097,6 +34146,7 @@ JENKINS-32630:jenkinsci/git-plugin#2799
 JENKINS-32631:jenkinsci/job-dsl-plugin#1976
 JENKINS-32632:jenkinsci/jenkins#21721
 JENKINS-32633:jenkinsci/bitbucket-build-status-notifier-plugin#74
+JENKINS-32634:jenkinsci/matrix-auth-plugin#245
 JENKINS-32635:jenkinsci/maven-plugin#1532
 JENKINS-32636:jenkinsci/p4-plugin#894
 JENKINS-32637:jenkinsci/release-plugin#127
@@ -34551,6 +34601,7 @@ JENKINS-33096:jenkinsci/delivery-pipeline-plugin#214
 JENKINS-33096:jenkinsci/delivery-pipeline-plugin#513
 JENKINS-33097:jenkinsci/delivery-pipeline-plugin#215
 JENKINS-33097:jenkinsci/delivery-pipeline-plugin#514
+JENKINS-33098:jenkinsci/matrix-auth-plugin#246
 JENKINS-33099:jenkinsci/support-core-plugin#739
 JENKINS-33101:jenkinsci/jira-plugin#964
 JENKINS-33102:jenkinsci/jenkins#24957
@@ -35003,6 +35054,7 @@ JENKINS-33565:jenkinsci/clearcase-ucm-plugin#183
 JENKINS-33566:jenkinsci/jenkins#16860
 JENKINS-33567:jenkinsci/jenkins#16861
 JENKINS-33568:jenkinsci/jenkins#16862
+JENKINS-33569:jenkinsci/matrix-auth-plugin#247
 JENKINS-33570:jenkinsci/parameterized-remote-trigger-plugin#153
 JENKINS-33571:jenkinsci/jenkins#16863
 JENKINS-33572:jenkinsci/jenkins#16864
@@ -35656,6 +35708,7 @@ JENKINS-34228:jenkinsci/jenkins#17026
 JENKINS-34229:jenkinsci/build-name-setter-plugin#218
 JENKINS-34230:jenkinsci/branch-api-plugin#595
 JENKINS-34231:jenkinsci/jenkins-multijob-plugin#613
+JENKINS-34232:jenkinsci/matrix-auth-plugin#248
 JENKINS-34233:jenkinsci/maven-plugin#1543
 JENKINS-34235:jenkinsci/workflow-aggregator-plugin#460
 JENKINS-34236:jenkinsci/subversion-plugin#1360
@@ -36033,6 +36086,7 @@ JENKINS-34612:jenkinsci/github-branch-source-plugin#961
 JENKINS-34613:jenkinsci/cmakebuilder-plugin#39
 JENKINS-34614:jenkinsci/acceptance-test-harness#2344
 JENKINS-34615:jenkinsci/pipeline-model-definition-plugin#835
+JENKINS-34616:jenkinsci/matrix-auth-plugin#249
 JENKINS-34617:jenkinsci/extended-choice-parameter-plugin#218
 JENKINS-34618:jenkinsci/active-choices-plugin#637
 JENKINS-34619:jenkinsci/bitbucket-build-status-notifier-plugin#80
@@ -36811,6 +36865,7 @@ JENKINS-35459:jenkinsci/jenkins#17230
 JENKINS-35460:jenkinsci/git-plugin#2875
 JENKINS-35461:jenkinsci/htmlpublisher-plugin#481
 JENKINS-35462:jenkinsci/mailer-plugin#540
+JENKINS-35464:jenkinsci/matrix-auth-plugin#250
 JENKINS-35465:jenkinsci/ec2-plugin#1466
 JENKINS-35466:jenkinsci/acceptance-test-harness#2362
 JENKINS-35467:jenkinsci/bitbucket-branch-source-plugin#1287
@@ -38009,6 +38064,7 @@ JENKINS-36784:jenkinsci/blueocean-plugin#3038
 JENKINS-36785:jenkinsci/jenkins#17356
 JENKINS-36786:jenkinsci/JiraTestResultReporter-plugin#369
 JENKINS-36787:jenkinsci/cron_column-plugin#68
+JENKINS-36788:jenkinsci/matrix-auth-plugin#251
 JENKINS-36789:jenkinsci/jenkins#17357
 JENKINS-36790:jenkinsci/elasticbox-plugin#67
 JENKINS-36791:jenkinsci/workflow-aggregator-plugin#536
@@ -39095,6 +39151,7 @@ JENKINS-37900:jenkinsci/change-assembly-version-plugin#83
 JENKINS-37901:jenkinsci/change-assembly-version-plugin#84
 JENKINS-37902:jenkinsci/summary_report-plugin#64
 JENKINS-37903:jenkinsci/unleash-plugin#64
+JENKINS-37904:jenkinsci/matrix-auth-plugin#252
 JENKINS-37905:jenkinsci/jenkins#17493
 JENKINS-37906:jenkinsci/websphere-deployer-plugin#82
 JENKINS-37907:jenkinsci/github-branch-source-plugin#995
@@ -39301,6 +39358,7 @@ JENKINS-38115:jenkinsci/ec2-fleet-plugin#540
 JENKINS-38116:jenkinsci/workflow-aggregator-plugin#594
 JENKINS-38118:jenkinsci/gradle-plugin#768
 JENKINS-38119:jenkinsci/jenkins#17510
+JENKINS-38120:jenkinsci/matrix-auth-plugin#253
 JENKINS-38121:jenkinsci/patch-parameter-plugin#16
 JENKINS-38122:jenkinsci/pipeline-maven-plugin#978
 JENKINS-38123:jenkinsci/jenkins#17511
@@ -39531,6 +39589,7 @@ JENKINS-38351:jenkinsci/job-dsl-plugin#2088
 JENKINS-38352:jenkinsci/script-security-plugin#707
 JENKINS-38353:jenkinsci/ownership-plugin#174
 JENKINS-38354:jenkinsci/workflow-cps-plugin#1224
+JENKINS-38356:jenkinsci/matrix-auth-plugin#254
 JENKINS-38357:jenkinsci/teamconcert-plugin#93
 JENKINS-38358:jenkinsci/github-plugin#596
 JENKINS-38359:jenkinsci/blueocean-plugin#3263
@@ -40348,6 +40407,7 @@ JENKINS-39172:jenkinsci/jenkins#17623
 JENKINS-39173:jenkinsci/git-plugin#2976
 JENKINS-39174:jenkinsci/copyartifact-plugin#494
 JENKINS-39175:jenkinsci/bitbucket-branch-source-plugin#1320
+JENKINS-39176:jenkinsci/matrix-auth-plugin#255
 JENKINS-39177:jenkinsci/hpe-application-automation-tools-plugin#849
 JENKINS-39178:jenkinsci/teamconcert-plugin#94
 JENKINS-39179:jenkinsci/remoting#1196
@@ -40577,6 +40637,7 @@ JENKINS-39405:jenkinsci/jenkins#17653
 JENKINS-39406:jenkinsci/jenkins#25004
 JENKINS-39407:jenkinsci/pipeline-maven-plugin#981
 JENKINS-39408:jenkinsci/jenkins#17654
+JENKINS-39409:jenkinsci/matrix-auth-plugin#256
 JENKINS-39410:jenkinsci/clover-plugin#164
 JENKINS-39411:jenkinsci/quality-gates-plugin#66
 JENKINS-39412:jenkinsci/jenkins#17655
@@ -41036,6 +41097,7 @@ JENKINS-39869:jenkinsci/nodelabelparameter-plugin#553
 JENKINS-39870:jenkinsci/matrix-project-plugin#673
 JENKINS-39871:jenkinsci/blueocean-plugin#3460
 JENKINS-39872:jenkinsci/job-import-plugin#123
+JENKINS-39873:jenkinsci/matrix-auth-plugin#257
 JENKINS-39874:jenkinsci/workflow-cps-plugin#1253
 JENKINS-39875:jenkinsci/pipeline-build-step-plugin#188
 JENKINS-39876:jenkinsci/gogs-webhook-plugin#84
@@ -41681,6 +41743,7 @@ JENKINS-40533:jenkinsci/pipeline-groovy-lib-plugin#236
 JENKINS-40534:jenkinsci/hpe-application-automation-tools-plugin#873
 JENKINS-40535:jenkinsci/workflow-aggregator-plugin#657
 JENKINS-40536:jenkinsci/pipeline-input-step-plugin#280
+JENKINS-40537:jenkinsci/matrix-auth-plugin#258
 JENKINS-40538:jenkinsci/workflow-aggregator-plugin#658
 JENKINS-40539:jenkinsci/pipeline-input-step-plugin#281
 JENKINS-40540:jenkinsci/acceptance-test-harness#2421
@@ -42046,6 +42109,7 @@ JENKINS-40906:jenkinsci/workflow-multibranch-plugin#442
 JENKINS-40907:jenkinsci/artifactory-plugin#244
 JENKINS-40908:jenkinsci/git-plugin#3021
 JENKINS-40909:jenkinsci/workflow-durable-task-step-plugin#509
+JENKINS-40910:jenkinsci/matrix-auth-plugin#259
 JENKINS-40911:jenkinsci/global-build-stats-plugin#151
 JENKINS-40912:jenkinsci/workflow-basic-steps-plugin#420
 JENKINS-40914:jenkinsci/credentials-plugin#767
@@ -44467,6 +44531,7 @@ JENKINS-43405:jenkinsci/jenkins#21996
 JENKINS-43406:jenkinsci/workflow-multibranch-plugin#456
 JENKINS-43407:jenkinsci/jenkins#21997
 JENKINS-43408:jenkinsci/blueocean-plugin#5245
+JENKINS-43409:jenkinsci/matrix-auth-plugin#260
 JENKINS-43410:jenkinsci/hpe-application-automation-tools-plugin#915
 JENKINS-43411:jenkinsci/blueocean-plugin#4020
 JENKINS-43412:jenkinsci/parameterized-trigger-plugin#720
@@ -45704,6 +45769,7 @@ JENKINS-44661:jenkinsci/emailext-template-plugin#176
 JENKINS-44662:jenkinsci/packaging#639
 JENKINS-44663:jenkinsci/jenkins#22123
 JENKINS-44664:jenkinsci/role-strategy-plugin#515
+JENKINS-44665:jenkinsci/matrix-auth-plugin#261
 JENKINS-44666:jenkinsci/blueocean-plugin#4176
 JENKINS-44667:jenkinsci/blueocean-plugin#4177
 JENKINS-44668:jenkinsci/hpe-application-automation-tools-plugin#932
@@ -46086,6 +46152,7 @@ JENKINS-45048:jenkinsci/blueocean-plugin#4239
 JENKINS-45049:jenkinsci/git-plugin#3126
 JENKINS-45050:jenkinsci/matrix-project-plugin#687
 JENKINS-45051:jenkinsci/jenkins#25081
+JENKINS-45052:jenkinsci/matrix-auth-plugin#262
 JENKINS-45053:jenkinsci/envinject-plugin#598
 JENKINS-45054:jenkinsci/groovy-postbuild-plugin#163
 JENKINS-45055:jenkinsci/envinject-plugin#599
@@ -46296,6 +46363,7 @@ JENKINS-45264:jenkinsci/influxdb-plugin#206
 JENKINS-45265:jenkinsci/pipeline-maven-plugin#1050
 JENKINS-45266:jenkinsci/docker-plugin#1289
 JENKINS-45267:jenkinsci/blueocean-plugin#4270
+JENKINS-45268:jenkinsci/matrix-auth-plugin#263
 JENKINS-45269:jenkinsci/blueocean-plugin#4271
 JENKINS-45270:jenkinsci/pipeline-model-definition-plugin#1102
 JENKINS-45271:jenkinsci/maven-plugin#1615
@@ -46533,6 +46601,7 @@ JENKINS-45507:jenkinsci/active-choices-plugin#693
 JENKINS-45508:jenkinsci/dependency-check-plugin#275
 JENKINS-45510:jenkinsci/copy-to-slave-plugin#59
 JENKINS-45511:jenkinsci/blueocean-plugin#4306
+JENKINS-45513:jenkinsci/matrix-auth-plugin#264
 JENKINS-45514:jenkinsci/workflow-multibranch-plugin#466
 JENKINS-45515:jenkinsci/artifactory-plugin#284
 JENKINS-45516:jenkinsci/jenkins#22176
@@ -47203,6 +47272,7 @@ JENKINS-46186:jenkinsci/blueocean-plugin#4365
 JENKINS-46187:jenkinsci/blueocean-plugin#4366
 JENKINS-46188:jenkinsci/artifactory-plugin#291
 JENKINS-46189:jenkinsci/script-security-plugin#756
+JENKINS-46190:jenkinsci/matrix-auth-plugin#265
 JENKINS-46191:jenkinsci/script-security-plugin#757
 JENKINS-46192:jenkinsci/script-security-plugin#758
 JENKINS-46193:jenkinsci/blueocean-plugin#4367
@@ -47656,6 +47726,7 @@ JENKINS-46650:jenkinsci/git-plugin#3187
 JENKINS-46651:jenkinsci/kubernetes-plugin#1930
 JENKINS-46652:jenkinsci/jenkins#22284
 JENKINS-46653:jenkinsci/jenkins#22285
+JENKINS-46654:jenkinsci/matrix-auth-plugin#266
 JENKINS-46655:jenkinsci/git-plugin#3188
 JENKINS-46656:jenkinsci/blueocean-plugin#4413
 JENKINS-46657:jenkinsci/blueocean-plugin#4414
@@ -47701,6 +47772,7 @@ JENKINS-46698:jenkinsci/workflow-cps-global-lib-plugin#327
 JENKINS-46699:jenkinsci/blueocean-plugin#4418
 JENKINS-46700:jenkinsci/copyartifact-plugin#506
 JENKINS-46701:jenkinsci/jenkins#22292
+JENKINS-46702:jenkinsci/matrix-auth-plugin#267
 JENKINS-46703:jenkinsci/workflow-cps-plugin#1358
 JENKINS-46704:jenkinsci/blueocean-plugin#4419
 JENKINS-46705:jenkinsci/jenkins#22293
@@ -47824,6 +47896,9 @@ JENKINS-46828:jenkinsci/jenkins#22308
 JENKINS-46829:jenkinsci/logging-plugin#16
 JENKINS-46830:jenkinsci/workflow-aggregator-plugin#815
 JENKINS-46831:jenkinsci/docker-workflow-plugin#520
+JENKINS-46832:jenkinsci/matrix-auth-plugin#268
+JENKINS-46833:jenkinsci/matrix-auth-plugin#269
+JENKINS-46834:jenkinsci/matrix-auth-plugin#270
 JENKINS-46835:jenkinsci/http-request-plugin#276
 JENKINS-46836:jenkinsci/jira-trigger-plugin#52
 JENKINS-46837:jenkinsci/ec2-plugin#1538
@@ -47899,6 +47974,7 @@ JENKINS-46910:jenkinsci/blueocean-plugin#5281
 JENKINS-46911:jenkinsci/jenkins#22315
 JENKINS-46912:jenkinsci/ansible-plugin#445
 JENKINS-46913:jenkinsci/blueocean-plugin#4443
+JENKINS-46914:jenkinsci/matrix-auth-plugin#271
 JENKINS-46915:jenkinsci/jenkins#25110
 JENKINS-46917:jenkinsci/influxdb-plugin#207
 JENKINS-46918:jenkinsci/pipeline-model-definition-plugin#1158
@@ -47906,6 +47982,7 @@ JENKINS-46919:jenkinsci/p4-plugin#1126
 JENKINS-46920:jenkinsci/workflow-cps-global-lib-plugin#330
 JENKINS-46921:jenkinsci/git-plugin#3192
 JENKINS-46922:jenkinsci/git-plugin#3193
+JENKINS-46923:jenkinsci/matrix-auth-plugin#272
 JENKINS-46924:jenkinsci/mstest-plugin#82
 JENKINS-46925:jenkinsci/config-file-provider-plugin#552
 JENKINS-46926:jenkinsci/kubernetes-plugin#1938
@@ -47925,6 +48002,7 @@ JENKINS-46940:jenkinsci/parameterized-trigger-plugin#731
 JENKINS-46941:jenkinsci/blueocean-plugin#4444
 JENKINS-46942:jenkinsci/jenkins#22317
 JENKINS-46943:jenkinsci/active-directory-plugin#542
+JENKINS-46944:jenkinsci/matrix-auth-plugin#273
 JENKINS-46945:jenkinsci/workflow-job-plugin#638
 JENKINS-46946:jenkinsci/bitbucket-branch-source-plugin#1415
 JENKINS-46947:jenkinsci/jenkins#22318
@@ -48139,6 +48217,7 @@ JENKINS-47161:jenkinsci/maven-plugin#1633
 JENKINS-47162:jenkinsci/workflow-cps-plugin#1370
 JENKINS-47163:jenkinsci/pipeline-model-definition-plugin#1166
 JENKINS-47164:jenkinsci/kubernetes-plugin#1943
+JENKINS-47165:jenkinsci/matrix-auth-plugin#274
 JENKINS-47166:jenkinsci/hpe-application-automation-tools-plugin#993
 JENKINS-47167:jenkinsci/jenkins-multijob-plugin#661
 JENKINS-47168:jenkinsci/jenkins#22345
@@ -48379,6 +48458,7 @@ JENKINS-47409:jenkinsci/delivery-pipeline-plugin#300
 JENKINS-47409:jenkinsci/delivery-pipeline-plugin#599
 JENKINS-47410:jenkinsci/release-plugin#137
 JENKINS-47411:jenkinsci/release-plugin#138
+JENKINS-47412:jenkinsci/matrix-auth-plugin#275
 JENKINS-47413:jenkinsci/p4-plugin#1140
 JENKINS-47414:jenkinsci/pipeline-model-definition-plugin#1175
 JENKINS-47415:jenkinsci/docker-workflow-plugin#524
@@ -48390,6 +48470,7 @@ JENKINS-47420:jenkinsci/gerrit-trigger-plugin#841
 JENKINS-47421:jenkinsci/pipeline-model-definition-plugin#1176
 JENKINS-47422:jenkinsci/amazon-ecs-plugin#491
 JENKINS-47423:jenkinsci/blueocean-plugin#4516
+JENKINS-47424:jenkinsci/matrix-auth-plugin#276
 JENKINS-47425:jenkinsci/remoting#1279
 JENKINS-47426:jenkinsci/jenkins#22364
 JENKINS-47427:jenkinsci/p4-plugin#1141
@@ -48518,6 +48599,7 @@ JENKINS-47551:jenkinsci/aws-sqs-plugin#44
 JENKINS-47552:jenkinsci/aws-sqs-plugin#45
 JENKINS-47553:jenkinsci/p4-plugin#1143
 JENKINS-47554:jenkinsci/openstack-cloud-plugin#550
+JENKINS-47555:jenkinsci/matrix-auth-plugin#277
 JENKINS-47556:jenkinsci/blueocean-plugin#4530
 JENKINS-47557:jenkinsci/bitbucket-branch-source-plugin#1421
 JENKINS-47558:jenkinsci/pipeline-maven-plugin#1083
@@ -48903,6 +48985,7 @@ JENKINS-47942:jenkinsci/remoting#1283
 JENKINS-47943:jenkinsci/blueocean-plugin#4577
 JENKINS-47944:jenkinsci/blueocean-plugin#4578
 JENKINS-47945:jenkinsci/ssh-agents-plugin#841
+JENKINS-47946:jenkinsci/matrix-auth-plugin#278
 JENKINS-47947:jenkinsci/docker-workflow-plugin#533
 JENKINS-47948:jenkinsci/jira-steps-plugin#312
 JENKINS-47949:jenkinsci/jira-steps-plugin#313
@@ -49664,6 +49747,7 @@ JENKINS-48731:jenkinsci/html5-notifier-plugin#24
 JENKINS-48732:jenkinsci/android-emulator-plugin#521
 JENKINS-48733:jenkinsci/workflow-basic-steps-plugin#453
 JENKINS-48734:jenkinsci/plugin-compat-tester#876
+JENKINS-48735:jenkinsci/matrix-auth-plugin#279
 JENKINS-48736:jenkinsci/plugin-compat-tester#877
 JENKINS-48737:jenkinsci/bitbucket-branch-source-plugin#1459
 JENKINS-48738:jenkinsci/configurationslicing-plugin#485
@@ -49914,6 +49998,7 @@ JENKINS-48990:jenkinsci/durable-task-plugin#413
 JENKINS-48991:jenkinsci/artifactory-plugin#306
 JENKINS-48992:jenkinsci/dry-plugin#36
 JENKINS-48993:jenkinsci/nunit-plugin#263
+JENKINS-48994:jenkinsci/matrix-auth-plugin#280
 JENKINS-48995:jenkinsci/testlink-plugin#220
 JENKINS-48996:jenkinsci/branch-api-plugin#695
 JENKINS-48997:jenkinsci/git-client-plugin#1566
@@ -50242,6 +50327,7 @@ JENKINS-49329:jenkinsci/jenkins#25161
 JENKINS-49330:jenkinsci/jira-plugin#1030
 JENKINS-49331:jenkinsci/jenkins#22557
 JENKINS-49332:jenkinsci/github-plugin#647
+JENKINS-49333:jenkinsci/matrix-auth-plugin#281
 JENKINS-49334:jenkinsci/pipeline-maven-plugin#1113
 JENKINS-49335:jenkinsci/rtc-plugin#45
 JENKINS-49336:jenkinsci/github-branch-source-plugin#1164
@@ -52806,6 +52892,7 @@ JENKINS-51963:jenkinsci/artifact-manager-s3-plugin#708
 JENKINS-51964:jenkinsci/docker-workflow-plugin#575
 JENKINS-51965:jenkinsci/jenkins#22826
 JENKINS-51966:jenkinsci/jenkins#22827
+JENKINS-51967:jenkinsci/matrix-auth-plugin#282
 JENKINS-51969:jenkinsci/remoting#1341
 JENKINS-51970:jenkinsci/antisamy-markup-formatter-plugin#153
 JENKINS-51971:jenkinsci/jenkins#22828
@@ -53002,6 +53089,7 @@ JENKINS-52163:jenkins-infra/evergreen#598
 JENKINS-52164:jenkinsci/jenkins#19850
 JENKINS-52165:jenkinsci/durable-task-plugin#429
 JENKINS-52166:jenkinsci/jenkins#19851
+JENKINS-52167:jenkinsci/matrix-auth-plugin#283
 JENKINS-52168:jenkinsci/support-core-plugin#797
 JENKINS-52169:jenkinsci/p4-plugin#1227
 JENKINS-52170:jenkinsci/dashboard-view-plugin#609
@@ -53641,6 +53729,7 @@ JENKINS-52823:jenkinsci/jenkins#25246
 JENKINS-52824:jenkinsci/google-cloudbuild-plugin#45
 JENKINS-52825:jenkinsci/blueocean-plugin#4811
 JENKINS-52826:jenkinsci/google-compute-engine-plugin#591
+JENKINS-52827:jenkinsci/matrix-auth-plugin#284
 JENKINS-52828:jenkinsci/ec2-plugin#1602
 JENKINS-52829:jenkinsci/kubernetes-plugin#2073
 JENKINS-52830:jenkinsci/dockerhub-notification-plugin#103
@@ -53739,6 +53828,7 @@ JENKINS-52923:jenkinsci/blueocean-plugin#4816
 JENKINS-52924:jenkinsci/durable-task-plugin#438
 JENKINS-52925:jenkinsci/postbuildscript-plugin#345
 JENKINS-52926:jenkinsci/git-plugin#3334
+JENKINS-52927:jenkinsci/matrix-auth-plugin#285
 JENKINS-52928:jenkinsci/role-strategy-plugin#532
 JENKINS-52929:jenkinsci/hpe-application-automation-tools-plugin#1171
 JENKINS-52930:jenkinsci/artifactory-plugin#320
@@ -54634,6 +54724,7 @@ JENKINS-53845:jenkinsci/jenkins#20039
 JENKINS-53846:jenkinsci/scm-sync-configuration-plugin#262
 JENKINS-53847:jenkinsci/jenkins#20040
 JENKINS-53848:jenkinsci/poll-mailbox-trigger-plugin#81
+JENKINS-53849:jenkinsci/matrix-auth-plugin#286
 JENKINS-53850:jenkinsci/bitbucket-approve-plugin#13
 JENKINS-53851:jenkinsci/kubernetes-plugin#2114
 JENKINS-53852:jenkinsci/bitbucket-approve-plugin#14
@@ -54649,6 +54740,7 @@ JENKINS-53861:jenkinsci/influxdb-plugin#232
 JENKINS-53862:jenkinsci/blueocean-plugin#4872
 JENKINS-53863:jenkinsci/jenkins#20041
 JENKINS-53864:jenkinsci/log-parser-plugin#351
+JENKINS-53865:jenkinsci/matrix-auth-plugin#287
 JENKINS-53866:jenkinsci/docker-workflow-plugin#586
 JENKINS-53867:jenkinsci/jenkins#25271
 JENKINS-53868:jenkinsci/delivery-pipeline-plugin#312
@@ -55328,6 +55420,7 @@ JENKINS-54552:jenkinsci/jenkins#20109
 JENKINS-54553:jenkinsci/jenkins#20110
 JENKINS-54554:jenkinsci/jenkins#20111
 JENKINS-54555:jenkinsci/pipeline-model-definition-plugin#1338
+JENKINS-54556:jenkinsci/matrix-auth-plugin#288
 JENKINS-54557:jenkinsci/ansible-plugin#459
 JENKINS-54558:jenkinsci/packaging#658
 JENKINS-54559:jenkinsci/pipeline-maven-plugin#1191
@@ -55336,8 +55429,10 @@ JENKINS-54561:jenkinsci/jenkins#20112
 JENKINS-54562:jenkinsci/windows-slave-installer-module#97
 JENKINS-54563:jenkinsci/docker-plugin#1317
 JENKINS-54564:jenkinsci/jenkins#20113
+JENKINS-54565:jenkinsci/matrix-auth-plugin#289
 JENKINS-54566:jenkinsci/remoting#1363
 JENKINS-54567:jenkinsci/extra-columns-plugin#171
+JENKINS-54568:jenkinsci/matrix-auth-plugin#290
 JENKINS-54569:jenkinsci/tfs-plugin#496
 JENKINS-54570:jenkinsci/jenkins#20114
 JENKINS-54571:jenkinsci/jenkins#20115
@@ -55783,6 +55878,7 @@ JENKINS-55069:jenkinsci/ldap-plugin#515
 JENKINS-55070:jenkinsci/jenkins#20163
 JENKINS-55071:jenkinsci/bitbucket-branch-source-plugin#1529
 JENKINS-55072:jenkinsci/bitbucket-plugin#231
+JENKINS-55073:jenkinsci/matrix-auth-plugin#291
 JENKINS-55074:jenkinsci/basic-branch-build-strategies-plugin#246
 JENKINS-55075:jenkinsci/p4-plugin#1275
 JENKINS-55076:jenkinsci/jenkins#20164
@@ -56086,6 +56182,7 @@ JENKINS-55393:jenkinsci/blueocean-plugin#4918
 JENKINS-55394:jenkinsci/configuration-as-code-plugin#2963
 JENKINS-55395:jenkinsci/blueocean-plugin#4919
 JENKINS-55396:jenkinsci/workflow-support-plugin#411
+JENKINS-55397:jenkinsci/matrix-auth-plugin#292
 JENKINS-55398:jenkinsci/jenkins#20194
 JENKINS-55399:jenkinsci/build-monitor-plugin#1438
 JENKINS-55400:jenkinsci/pipeline-input-step-plugin#316
@@ -57425,6 +57522,7 @@ JENKINS-56761:jenkinsci/powershell-plugin#80
 JENKINS-56762:jenkinsci/artifactory-plugin#345
 JENKINS-56763:jenkinsci/tfs-plugin#507
 JENKINS-56764:jenkinsci/kubernetes-plugin#2178
+JENKINS-56765:jenkinsci/matrix-auth-plugin#293
 JENKINS-56766:jenkinsci/workflow-basic-steps-plugin#486
 JENKINS-56767:jenkinsci/jenkins#20351
 JENKINS-56768:jenkinsci/ssh-steps-plugin#216
@@ -57463,6 +57561,7 @@ JENKINS-56801:jenkinsci/git-plugin#3419
 JENKINS-56802:jenkinsci/jenkins#20357
 JENKINS-56803:jenkinsci/subversion-plugin#1505
 JENKINS-56804:jenkinsci/ansible-plugin#463
+JENKINS-56805:jenkinsci/matrix-auth-plugin#294
 JENKINS-56806:jenkinsci/influxdb-plugin#248
 JENKINS-56807:jenkinsci/jenkins#25350
 JENKINS-56809:jenkinsci/jenkins#20358
@@ -57917,6 +58016,7 @@ JENKINS-57309:jenkinsci/mashup-portlets-plugin#11
 JENKINS-57310:jenkinsci/publish-over-ssh-plugin#574
 JENKINS-57311:jenkinsci/workflow-aggregator-plugin#1005
 JENKINS-57312:jenkinsci/warnings-ng-plugin#2855
+JENKINS-57313:jenkinsci/matrix-auth-plugin#295
 JENKINS-57314:jenkinsci/p4-plugin#1310
 JENKINS-57315:jenkinsci/github-branch-source-plugin#1255
 JENKINS-57316:jenkinsci/workflow-aggregator-plugin#1006
@@ -58427,6 +58527,7 @@ JENKINS-57828:jenkinsci/kubernetes-plugin#2204
 JENKINS-57829:jenkinsci/kubernetes-plugin#2205
 JENKINS-57830:jenkinsci/kubernetes-plugin#2206
 JENKINS-57831:jenkinsci/remoting#1384
+JENKINS-57832:jenkinsci/matrix-auth-plugin#296
 JENKINS-57833:jenkinsci/pipeline-maven-plugin#1231
 JENKINS-57834:jenkinsci/role-strategy-plugin#577
 JENKINS-57835:jenkinsci/subversion-plugin#1510
@@ -58725,6 +58826,7 @@ JENKINS-58135:jenkinsci/parameterized-scheduler-plugin#341
 JENKINS-58136:jenkinsci/vsphere-cloud-plugin#380
 JENKINS-58137:jenkinsci/pipeline-utility-steps-plugin#415
 JENKINS-58138:jenkinsci/saml-plugin#673
+JENKINS-58139:jenkinsci/matrix-auth-plugin#297
 JENKINS-58141:jenkinsci/job-config-history-plugin#545
 JENKINS-58143:jenkinsci/kubernetes-plugin#2216
 JENKINS-58144:jenkinsci/jenkins#20476
@@ -59277,6 +59379,7 @@ JENKINS-58699:jenkinsci/appcenter-plugin#90
 JENKINS-58700:jenkinsci/jenkins#20518
 JENKINS-58701:jenkinsci/cloudbees-folder-plugin#680
 JENKINS-58702:jenkinsci/junit-plugin#1134
+JENKINS-58703:jenkinsci/matrix-auth-plugin#298
 JENKINS-58704:jenkinsci/blueocean-plugin#4999
 JENKINS-58705:jenkinsci/kubernetes-plugin#2239
 JENKINS-58706:jenkinsci/kubernetes-plugin#2240
@@ -60817,6 +60920,7 @@ JENKINS-60296:jenkinsci/gitlab-oauth-plugin#275
 JENKINS-60297:jenkinsci/git-plugin#3498
 JENKINS-60298:jenkinsci/blueocean-plugin#5030
 JENKINS-60299:jenkinsci/jenkins#20725
+JENKINS-60300:jenkinsci/matrix-auth-plugin#299
 JENKINS-60301:jenkinsci/gerrit-code-review-plugin#136
 JENKINS-60302:jenkinsci/authorize-project-plugin#440
 JENKINS-60303:jenkinsci/keycloak-plugin#41
@@ -61719,6 +61823,7 @@ JENKINS-61231:jenkinsci/warnings-ng-plugin#2948
 JENKINS-61232:jenkinsci/jenkins#25473
 JENKINS-61233:jenkinsci/jenkins#11361
 JENKINS-61234:jenkinsci/workflow-aggregator-plugin#1133
+JENKINS-61235:jenkinsci/matrix-auth-plugin#300
 JENKINS-61236:jenkinsci/atlassian-bitbucket-server-integration-plugin#526
 JENKINS-61237:jenkinsci/jenkins#11362
 JENKINS-61238:jenkinsci/agent-setup-plugin#133
@@ -61823,6 +61928,7 @@ JENKINS-61340:jenkinsci/kubernetes-plugin#2336
 JENKINS-61341:jenkinsci/credentials-binding-plugin#478
 JENKINS-61342:jenkinsci/http-request-plugin#292
 JENKINS-61343:jenkinsci/ec2-plugin#1743
+JENKINS-61344:jenkinsci/matrix-auth-plugin#301
 JENKINS-61345:jenkinsci/jenkins#11388
 JENKINS-61346:jenkinsci/job-dsl-plugin#2373
 JENKINS-61347:jenkinsci/jenkins#25475
@@ -62571,6 +62677,7 @@ JENKINS-62198:jenkinsci/warnings-ng-plugin#2995
 JENKINS-62199:jenkinsci/jclouds-plugin#339
 JENKINS-62200:jenkinsci/hpe-application-automation-tools-plugin#1434
 JENKINS-62201:jenkinsci/hpe-application-automation-tools-plugin#1435
+JENKINS-62202:jenkinsci/matrix-auth-plugin#302
 JENKINS-62203:jenkinsci/warnings-ng-plugin#2996
 JENKINS-62204:jenkinsci/kubernetes-plugin#2359
 JENKINS-62205:jenkinsci/copyartifact-plugin#533
@@ -63720,6 +63827,7 @@ JENKINS-63387:jenkinsci/splunk-devops-plugin#63
 JENKINS-63388:jenkinsci/analysis-model#1368
 JENKINS-63389:jenkinsci/github-api-plugin#328
 JENKINS-63390:jenkinsci/atlassian-bitbucket-server-integration-plugin#569
+JENKINS-63391:jenkinsci/matrix-auth-plugin#303
 JENKINS-63392:jenkinsci/workflow-cps-plugin#1575
 JENKINS-63393:jenkinsci/parameterized-remote-trigger-plugin#191
 JENKINS-63394:jenkinsci/jenkins#25517
@@ -64950,6 +65058,7 @@ JENKINS-64657:jenkinsci/analysis-model#1379
 JENKINS-64658:jenkinsci/extended-choice-parameter-plugin#246
 JENKINS-64659:jenkinsci/jenkins#11885
 JENKINS-64660:jenkinsci/jenkins#11886
+JENKINS-64661:jenkinsci/matrix-auth-plugin#304
 JENKINS-64662:jenkinsci/github-branch-source-plugin#1335
 JENKINS-64663:jenkinsci/workflow-aggregator-plugin#1231
 JENKINS-64664:jenkinsci/kubernetes-plugin#2420
@@ -65636,6 +65745,7 @@ JENKINS-65367:jenkinsci/gitlab-branch-source-plugin#693
 JENKINS-65368:jenkinsci/remoting#1440
 JENKINS-65369:jenkinsci/git-plugin#3650
 JENKINS-65370:jenkinsci/ez-templates-plugin#42
+JENKINS-65371:jenkinsci/matrix-auth-plugin#305
 JENKINS-65372:jenkinsci/artifactory-plugin#369
 JENKINS-65373:jenkinsci/groovy-plugin#228
 JENKINS-65374:jenkinsci/openstack-cloud-plugin#565
@@ -65778,6 +65888,7 @@ JENKINS-65518:jenkinsci/configuration-as-code-plugin#2984
 JENKINS-65519:jenkinsci/ec2-plugin#1824
 JENKINS-65521:jenkinsci/active-choices-plugin#789
 JENKINS-65522:jenkinsci/p4-plugin#1443
+JENKINS-65523:jenkinsci/matrix-auth-plugin#306
 JENKINS-65524:jenkinsci/jenkins#12020
 JENKINS-65525:jenkinsci/jenkins#12021
 JENKINS-65526:jenkinsci/jenkins#12022
@@ -65934,6 +66045,7 @@ JENKINS-65689:jenkinsci/gerrit-trigger-plugin#931
 JENKINS-65690:jenkinsci/ec2-plugin#1826
 JENKINS-65692:jenkinsci/influxdb-plugin#279
 JENKINS-65693:jenkinsci/github-branch-source-plugin#1355
+JENKINS-65694:jenkinsci/matrix-auth-plugin#307
 JENKINS-65695:jenkinsci/browserstack-integration-plugin#110
 JENKINS-65696:jenkinsci/branch-api-plugin#762
 JENKINS-65697:jenkinsci/bitbucket-plugin#257
@@ -66367,6 +66479,7 @@ JENKINS-66166:jenkinsci/kubernetes-plugin#2474
 JENKINS-66167:jenkinsci/platformlabeler-plugin#1853
 JENKINS-66168:jenkinsci/cloudbees-folder-plugin#699
 JENKINS-66169:jenkinsci/p4-plugin#1452
+JENKINS-66170:jenkinsci/matrix-auth-plugin#308
 JENKINS-66171:jenkinsci/docker-custom-build-environment-plugin#159
 JENKINS-66172:jenkinsci/remoting#1445
 JENKINS-66173:jenkinsci/plugin-compat-tester#940
@@ -66688,6 +66801,7 @@ JENKINS-66505:jenkinsci/aws-kinesis-consumer-plugin#14
 JENKINS-66506:jenkinsci/metrics-plugin#424
 JENKINS-66507:jenkinsci/jenkins#12154
 JENKINS-66508:jenkinsci/jenkins#12155
+JENKINS-66509:jenkinsci/matrix-auth-plugin#309
 JENKINS-66510:jenkinsci/kubernetes-plugin#2481
 JENKINS-66511:jenkinsci/nodelabelparameter-plugin#568
 JENKINS-66512:jenkinsci/kubernetes-plugin#2482
@@ -67125,6 +67239,7 @@ JENKINS-66960:jenkinsci/gerrit-trigger-plugin#942
 JENKINS-66961:jenkinsci/role-strategy-plugin#624
 JENKINS-66962:jenkinsci/stash-pullrequest-builder-plugin#233
 JENKINS-66963:jenkinsci/jenkins#12221
+JENKINS-66964:jenkinsci/matrix-auth-plugin#310
 JENKINS-66965:jenkinsci/javadoc-plugin#262
 JENKINS-66966:jenkinsci/ec2-plugin#1843
 JENKINS-66967:jenkinsci/pipeline-build-step-plugin#230
@@ -67358,7 +67473,9 @@ JENKINS-67206:jenkinsci/oracle-cloud-infrastructure-compute-plugin#18
 JENKINS-67207:jenkinsci/jenkins#12273
 JENKINS-67208:jenkinsci/artifactory-plugin#386
 JENKINS-67209:jenkinsci/ansible-plugin#474
+JENKINS-67210:jenkinsci/matrix-auth-plugin#311
 JENKINS-67211:jenkinsci/build-failure-analyzer-plugin#393
+JENKINS-67212:jenkinsci/matrix-auth-plugin#312
 JENKINS-67213:jenkinsci/workflow-cps-plugin#1617
 JENKINS-67214:jenkinsci/git-plugin#3698
 JENKINS-67215:jenkinsci/throttle-concurrent-builds-plugin#437
@@ -67450,6 +67567,7 @@ JENKINS-67307:jenkinsci/warnings-ng-plugin#3076
 JENKINS-67308:jenkinsci/credentials-plugin#912
 JENKINS-67309:jenkinsci/git-plugin#3700
 JENKINS-67310:jenkinsci/git-plugin#3701
+JENKINS-67311:jenkinsci/matrix-auth-plugin#313
 JENKINS-67312:jenkinsci/role-strategy-plugin#625
 JENKINS-67313:jenkinsci/schedule-build-plugin#477
 JENKINS-67314:jenkinsci/active-choices-plugin#802
@@ -67463,6 +67581,7 @@ JENKINS-67322:jenkinsci/pipeline-gitstatuswrapper-plugin#19
 JENKINS-67323:jenkinsci/websphere-deployer-plugin#123
 JENKINS-67324:jenkinsci/docker-workflow-plugin#679
 JENKINS-67325:jenkinsci/workflow-aggregator-plugin#1287
+JENKINS-67326:jenkinsci/matrix-auth-plugin#314
 JENKINS-67327:jenkinsci/ec2-plugin#1847
 JENKINS-67328:jenkinsci/p4-plugin#1463
 JENKINS-67329:jenkinsci/pipeline-utility-steps-plugin#443
@@ -67502,6 +67621,7 @@ JENKINS-67364:jenkinsci/dependency-check-plugin#338
 JENKINS-67365:jenkinsci/config-file-provider-plugin#594
 JENKINS-67366:jenkinsci/jenkins#12286
 JENKINS-67367:jenkinsci/performance-plugin#515
+JENKINS-67368:jenkinsci/matrix-auth-plugin#315
 JENKINS-67369:jenkinsci/talend-plugin#57
 JENKINS-67371:jenkinsci/configuration-as-code-plugin#2992
 JENKINS-67372:jenkinsci/jenkins#12287
@@ -67518,6 +67638,7 @@ JENKINS-67382:jenkinsci/log-parser-plugin#366
 JENKINS-67383:jenkinsci/github-oauth-plugin#460
 JENKINS-67384:jenkinsci/jira-trigger-plugin#96
 JENKINS-67385:jenkinsci/workflow-job-plugin#711
+JENKINS-67387:jenkinsci/matrix-auth-plugin#316
 JENKINS-67388:jenkinsci/jenkins#12288
 JENKINS-67389:jenkinsci/workflow-support-plugin#423
 JENKINS-67390:jenkinsci/kubernetes-plugin#2512
@@ -67555,6 +67676,7 @@ JENKINS-67422:jenkinsci/role-strategy-plugin#630
 JENKINS-67423:jenkinsci/kubernetes-plugin#2513
 JENKINS-67424:jenkinsci/checkmarx-plugin#214
 JENKINS-67425:jenkinsci/role-strategy-plugin#631
+JENKINS-67426:jenkinsci/matrix-auth-plugin#317
 JENKINS-67427:jenkinsci/support-core-plugin#901
 JENKINS-67428:jenkinsci/workflow-aggregator-plugin#1290
 JENKINS-67429:jenkinsci/jenkins#12293
@@ -67591,6 +67713,7 @@ JENKINS-67465:jenkinsci/jenkins#12300
 JENKINS-67466:jenkinsci/git-client-plugin#1642
 JENKINS-67467:jenkinsci/pipeline-build-step-plugin#233
 JENKINS-67468:jenkinsci/jenkins#12301
+JENKINS-67469:jenkinsci/matrix-auth-plugin#318
 JENKINS-67470:jenkinsci/jenkins#12302
 JENKINS-67471:jenkinsci/antisamy-markup-formatter-plugin#163
 JENKINS-67472:jenkinsci/parameterized-remote-trigger-plugin#201
@@ -67769,6 +67892,7 @@ JENKINS-67656:jenkinsci/jenkins#17848
 JENKINS-67657:jenkinsci/docker-commons-plugin#223
 JENKINS-67658:jenkinsci/job-config-history-plugin#572
 JENKINS-67659:jenkinsci/docker-workflow-plugin#687
+JENKINS-67661:jenkinsci/matrix-auth-plugin#319
 JENKINS-67662:jenkinsci/jenkins#17849
 JENKINS-67663:jenkinsci/nodelabelparameter-plugin#572
 JENKINS-67664:jenkinsci/kubernetes-plugin#2525
@@ -67797,6 +67921,7 @@ JENKINS-67690:jenkinsci/log-parser-plugin#367
 JENKINS-67691:jenkinsci/teamconcert-plugin#116
 JENKINS-67692:jenkinsci/pipeline-model-definition-plugin#1457
 JENKINS-67693:jenkinsci/adobe-cloud-manager-plugin#123
+JENKINS-67694:jenkinsci/matrix-auth-plugin#320
 JENKINS-67695:jenkinsci/cloudbees-folder-plugin#704
 JENKINS-67697:jenkinsci/workflow-basic-steps-plugin#524
 JENKINS-67698:jenkinsci/atlassian-jira-software-cloud-plugin#167
@@ -67807,6 +67932,7 @@ JENKINS-67703:jenkinsci/kubernetes-plugin#2527
 JENKINS-67704:jenkinsci/ansible-tower-plugin#83
 JENKINS-67705:jenkinsci/jira-trigger-plugin#98
 JENKINS-67706:jenkinsci/active-choices-plugin#803
+JENKINS-67707:jenkinsci/matrix-auth-plugin#321
 JENKINS-67708:jenkinsci/ansible-tower-plugin#84
 JENKINS-67709:jenkinsci/kubernetes-plugin#2528
 JENKINS-67710:jenkinsci/gitea-plugin#225
@@ -68258,6 +68384,7 @@ JENKINS-68188:jenkinsci/jenkins#17960
 JENKINS-68189:jenkinsci/jenkins#17961
 JENKINS-68190:jenkinsci/plugin-installation-manager-tool#1105
 JENKINS-68192:jenkinsci/prqa-plugin#47
+JENKINS-68193:jenkinsci/matrix-auth-plugin#322
 JENKINS-68194:jenkinsci/jenkins#17962
 JENKINS-68195:jenkinsci/ssh-agents-plugin#953
 JENKINS-68196:jenkinsci/jenkins#17963
@@ -68408,6 +68535,7 @@ JENKINS-68344:jenkinsci/workflow-multibranch-plugin#534
 JENKINS-68345:jenkinsci/custom-checkbox-parameter-plugin#24
 JENKINS-68346:jenkinsci/remoting#1465
 JENKINS-68347:jenkinsci/ec2-plugin#1857
+JENKINS-68348:jenkinsci/matrix-auth-plugin#323
 JENKINS-68349:jenkinsci/cmakebuilder-plugin#62
 JENKINS-68350:jenkinsci/ec2-fleet-plugin#562
 JENKINS-68351:jenkinsci/github-plugin#732
@@ -68623,6 +68751,7 @@ JENKINS-68576:jenkinsci/mercurial-plugin#593
 JENKINS-68578:jenkinsci/jenkins#18053
 JENKINS-68579:jenkinsci/jenkins#18054
 JENKINS-68580:jenkinsci/git-plugin#3730
+JENKINS-68581:jenkinsci/matrix-auth-plugin#324
 JENKINS-68582:jenkinsci/jenkins#18055
 JENKINS-68583:jenkinsci/jenkins#18056
 JENKINS-68584:jenkinsci/kubernetes-plugin#2547
@@ -68734,6 +68863,7 @@ JENKINS-68698:jenkinsci/jenkins#18090
 JENKINS-68699:jenkinsci/jenkins#18091
 JENKINS-68700:jenkinsci/nunit-plugin#274
 JENKINS-68701:jenkinsci/jenkinsfile-runner#803
+JENKINS-68703:jenkinsci/matrix-auth-plugin#325
 JENKINS-68704:jenkinsci/jenkins#18092
 JENKINS-68705:jenkinsci/gradle-plugin#808
 JENKINS-68706:jenkinsci/jenkins#18093
@@ -68817,6 +68947,7 @@ JENKINS-68786:jenkinsci/groovy-postbuild-plugin#183
 JENKINS-68787:jenkinsci/jenkins#25623
 JENKINS-68788:jenkinsci/jenkins#18112
 JENKINS-68789:jenkinsci/gitea-plugin#232
+JENKINS-68790:jenkinsci/matrix-auth-plugin#326
 JENKINS-68791:jenkinsci/credentials-plugin#922
 JENKINS-68792:jenkinsci/influxdb-plugin#293
 JENKINS-68793:jenkinsci/dimensionsscm-plugin#126
@@ -68941,6 +69072,8 @@ JENKINS-68917:jenkinsci/jenkins#18148
 JENKINS-68918:jenkinsci/extended-choice-parameter-plugin#257
 JENKINS-68919:jenkinsci/jenkins#18149
 JENKINS-68921:jenkinsci/atlassian-bitbucket-server-integration-plugin#652
+JENKINS-68922:jenkinsci/matrix-auth-plugin#327
+JENKINS-68923:jenkinsci/matrix-auth-plugin#328
 JENKINS-68924:jenkinsci/maven-plugin#1736
 JENKINS-68925:jenkinsci/jenkins#18150
 JENKINS-68926:jenkinsci/jenkins#18151
@@ -69019,6 +69152,7 @@ JENKINS-69009:jenkinsci/envinject-plugin#647
 JENKINS-69010:jenkinsci/github-pr-coverage-status-plugin#135
 JENKINS-69011:jenkinsci/git-plugin#3735
 JENKINS-69012:jenkinsci/role-strategy-plugin#658
+JENKINS-69013:jenkinsci/matrix-auth-plugin#329
 JENKINS-69014:jenkinsci/kubernetes-plugin#2567
 JENKINS-69015:jenkinsci/git-plugin#3736
 JENKINS-69016:jenkinsci/active-choices-plugin#815
@@ -70134,6 +70268,7 @@ JENKINS-70226:jenkinsci/log-parser-plugin#374
 JENKINS-70227:jenkinsci/jenkins#18407
 JENKINS-70228:jenkinsci/envinject-plugin#652
 JENKINS-70230:jenkinsci/jira-steps-plugin#372
+JENKINS-70231:jenkinsci/matrix-auth-plugin#330
 JENKINS-70232:jenkinsci/calendar-view-plugin#239
 JENKINS-70233:jenkinsci/calendar-view-plugin#240
 JENKINS-70234:jenkinsci/gerrit-trigger-plugin#965
@@ -70491,6 +70626,7 @@ JENKINS-70605:jenkinsci/artifact-manager-s3-plugin#744
 JENKINS-70606:jenkinsci/parameterized-scheduler-plugin#351
 JENKINS-70607:jenkinsci/ec2-fleet-plugin#563
 JENKINS-70608:jenkinsci/workflow-aggregator-plugin#1347
+JENKINS-70609:jenkinsci/matrix-auth-plugin#331
 JENKINS-70610:jenkinsci/teamconcert-plugin#118
 JENKINS-70611:jenkinsci/jenkins#18450
 JENKINS-70612:jenkinsci/kubernetes-plugin#2615
@@ -70698,6 +70834,7 @@ JENKINS-70824:jenkinsci/analysis-model#1407
 JENKINS-70825:jenkinsci/jenkins#18483
 JENKINS-70826:jenkinsci/warnings-ng-plugin#3110
 JENKINS-70827:jenkinsci/warnings-ng-plugin#3111
+JENKINS-70828:jenkinsci/matrix-auth-plugin#332
 JENKINS-70829:jenkinsci/kubernetes-plugin#2628
 JENKINS-70830:jenkinsci/conjur-credentials-plugin#59
 JENKINS-70831:jenkinsci/pipeline-groovy-lib-plugin#245
@@ -71378,6 +71515,7 @@ JENKINS-71553:jenkinsci/jenkins#18692
 JENKINS-71554:jenkinsci/ec2-plugin#1901
 JENKINS-71555:jenkinsci/jenkins#25691
 JENKINS-71556:jenkinsci/job-dsl-plugin#2511
+JENKINS-71557:jenkinsci/matrix-auth-plugin#333
 JENKINS-71558:jenkinsci/bitbucket-branch-source-plugin#1612
 JENKINS-71559:jenkinsci/logstash-plugin#249
 JENKINS-71560:jenkinsci/blueocean-plugin#5176
@@ -71792,6 +71930,7 @@ JENKINS-72008:jenkinsci/echarts-api-plugin#465
 JENKINS-72009:jenkinsci/jenkins#18757
 JENKINS-72010:jenkinsci/workflow-job-plugin#723
 JENKINS-72011:jenkinsci/warnings-ng-plugin#3124
+JENKINS-72012:jenkinsci/matrix-auth-plugin#334
 JENKINS-72013:jenkinsci/p4-plugin#1528
 JENKINS-72014:jenkinsci/role-strategy-plugin#693
 JENKINS-72015:jenkinsci/git-forensics-plugin#1172
@@ -71803,6 +71942,7 @@ JENKINS-72021:jenkinsci/jira-trigger-plugin#109
 JENKINS-72022:jenkinsci/build-name-setter-plugin#239
 JENKINS-72023:jenkinsci/bitbucket-branch-source-plugin#1614
 JENKINS-72024:jenkinsci/cloudbees-folder-plugin#714
+JENKINS-72025:jenkinsci/matrix-auth-plugin#335
 JENKINS-72026:jenkinsci/branch-api-plugin#779
 JENKINS-72027:jenkinsci/prqa-plugin#51
 JENKINS-72028:jenkinsci/jenkins#18761
@@ -71845,6 +71985,7 @@ JENKINS-72064:jenkinsci/artifact-manager-s3-plugin#749
 JENKINS-72065:jenkinsci/htmlpublisher-plugin#566
 JENKINS-72066:jenkinsci/jira-trigger-plugin#110
 JENKINS-72067:jenkinsci/jenkins#18767
+JENKINS-72069:jenkinsci/matrix-auth-plugin#336
 JENKINS-72070:jenkinsci/jenkins#18768
 JENKINS-72071:jenkinsci/atlassian-bitbucket-server-integration-plugin#692
 JENKINS-72072:jenkinsci/branch-api-plugin#780
@@ -71952,6 +72093,7 @@ JENKINS-72177:jenkinsci/jenkins#18795
 JENKINS-72178:jenkinsci/docker-workflow-plugin#711
 JENKINS-72179:jenkinsci/jenkins#18796
 JENKINS-72181:jenkinsci/jenkins#18797
+JENKINS-72182:jenkinsci/matrix-auth-plugin#337
 JENKINS-72183:jenkinsci/jenkins#18798
 JENKINS-72184:jenkinsci/workflow-basic-steps-plugin#530
 JENKINS-72185:jenkinsci/mina-sshd-api-plugin#195
@@ -72027,6 +72169,7 @@ JENKINS-72258:jenkinsci/p4-plugin#1536
 JENKINS-72259:jenkinsci/periodicbackup-plugin#55
 JENKINS-72261:jenkinsci/kubernetes-plugin#2668
 JENKINS-72262:jenkinsci/gitlab-api-plugin#148
+JENKINS-72263:jenkinsci/matrix-auth-plugin#338
 JENKINS-72264:jenkinsci/script-security-plugin#889
 JENKINS-72265:jenkinsci/atlassian-bitbucket-server-integration-plugin#695
 JENKINS-72267:jenkinsci/ssh-steps-plugin#249
@@ -72069,6 +72212,7 @@ JENKINS-72305:jenkinsci/warnings-ng-plugin#3127
 JENKINS-72306:jenkinsci/scriptler-plugin#276
 JENKINS-72307:jenkinsci/build-with-parameters-plugin#68
 JENKINS-72308:jenkinsci/pipeline-stage-view-plugin#675
+JENKINS-72309:jenkinsci/matrix-auth-plugin#339
 JENKINS-72310:jenkinsci/coverage-plugin#602
 JENKINS-72311:jenkinsci/log-parser-plugin#376
 JENKINS-72313:jenkinsci/implied-labels-plugin#329
@@ -72186,6 +72330,7 @@ JENKINS-72433:jenkinsci/folder-auth-plugin#140
 JENKINS-72434:jenkinsci/build-failure-analyzer-plugin#405
 JENKINS-72435:jenkinsci/jira-steps-plugin#376
 JENKINS-72436:jenkinsci/durable-task-plugin#505
+JENKINS-72437:jenkinsci/matrix-auth-plugin#340
 JENKINS-72438:jenkinsci/jenkins#18833
 JENKINS-72439:jenkinsci/artifact-manager-s3-plugin#751
 JENKINS-72440:jenkinsci/jenkins#18834
@@ -72269,6 +72414,7 @@ JENKINS-72521:jenkinsci/monitoring-plugin#74
 JENKINS-72522:jenkinsci/role-strategy-plugin#697
 JENKINS-72523:jenkinsci/jira-steps-plugin#377
 JENKINS-72525:jenkinsci/artifactory-plugin#421
+JENKINS-72526:jenkinsci/matrix-auth-plugin#341
 JENKINS-72527:jenkinsci/promoted-builds-plugin#713
 JENKINS-72528:jenkinsci/pipeline-stage-view-plugin#676
 JENKINS-72529:jenkinsci/pipeline-maven-plugin#1307
@@ -72283,6 +72429,7 @@ JENKINS-72537:jenkinsci/workflow-cps-plugin#1679
 JENKINS-72538:jenkinsci/robot-plugin#248
 JENKINS-72539:jenkinsci/git-plugin#3825
 JENKINS-72540:jenkinsci/jenkins#16336
+JENKINS-72541:jenkinsci/matrix-auth-plugin#342
 JENKINS-72542:jenkinsci/gerrit-trigger-plugin#987
 JENKINS-72543:jenkinsci/jenkins#16337
 JENKINS-72544:jenkinsci/coverage-plugin#610
@@ -72456,6 +72603,7 @@ JENKINS-72720:jenkinsci/pipeline-model-definition-plugin#1477
 JENKINS-72721:jenkinsci/atlassian-bitbucket-server-integration-plugin#703
 JENKINS-72722:jenkinsci/ldap-plugin#590
 JENKINS-72723:jenkinsci/git-plugin#3829
+JENKINS-72724:jenkinsci/matrix-auth-plugin#343
 JENKINS-72725:jenkinsci/jenkins#16358
 JENKINS-72726:jenkinsci/coverage-plugin#617
 JENKINS-72727:jenkinsci/credentials-plugin#953
@@ -72707,6 +72855,7 @@ JENKINS-72985:jenkinsci/jenkins#16405
 JENKINS-72986:jenkinsci/warnings-ng-plugin#3142
 JENKINS-72987:jenkinsci/active-choices-plugin#859
 JENKINS-72988:jenkinsci/jenkins#16406
+JENKINS-72989:jenkinsci/matrix-auth-plugin#344
 JENKINS-72992:jenkinsci/config-file-provider-plugin#600
 JENKINS-72993:jenkinsci/git-plugin#3834
 JENKINS-72994:jenkinsci/jenkins#16407
@@ -72731,6 +72880,7 @@ JENKINS-73013:jenkinsci/saml-plugin#742
 JENKINS-73014:jenkinsci/display-url-api-plugin#334
 JENKINS-73015:jenkinsci/jenkins#16414
 JENKINS-73016:jenkinsci/run-condition-plugin#175
+JENKINS-73017:jenkinsci/matrix-auth-plugin#345
 JENKINS-73019:jenkinsci/artifact-manager-s3-plugin#753
 JENKINS-73020:jenkinsci/atlassian-jira-software-cloud-plugin#175
 JENKINS-73021:jenkinsci/coverage-plugin#624
@@ -72920,6 +73070,7 @@ JENKINS-73219:jenkinsci/nested-view-plugin#133
 JENKINS-73220:jenkinsci/jenkins#16443
 JENKINS-73221:jenkinsci/active-choices-plugin#865
 JENKINS-73222:jenkinsci/kubernetes-plugin#2698
+JENKINS-73223:jenkinsci/matrix-auth-plugin#346
 JENKINS-73224:jenkinsci/kubernetes-plugin#2699
 JENKINS-73225:jenkinsci/matrix-project-plugin#746
 JENKINS-73226:jenkinsci/gitea-plugin#247
@@ -73415,6 +73566,7 @@ JENKINS-73752:jenkinsci/metrics-plugin#432
 JENKINS-73753:jenkinsci/modernstatus-plugin#16
 JENKINS-73754:jenkinsci/gerrit-trigger-plugin#994
 JENKINS-73755:jenkinsci/credentials-plugin#968
+JENKINS-73756:jenkinsci/matrix-auth-plugin#347
 JENKINS-73757:jenkinsci/pipeline-github-plugin#151
 JENKINS-73758:jenkinsci/pipeline-github-plugin#152
 JENKINS-73759:jenkinsci/job-dsl-plugin#2529
@@ -74515,6 +74667,7 @@ JENKINS-74906:jenkinsci/sse-gateway-plugin#310
 JENKINS-74907:jenkinsci/ec2-plugin#1940
 JENKINS-74908:jenkinsci/workflow-job-plugin#728
 JENKINS-74909:jenkinsci/bitbucket-plugin#281
+JENKINS-74910:jenkinsci/matrix-auth-plugin#348
 JENKINS-74912:jenkinsci/docker-workflow-plugin#724
 JENKINS-74913:jenkinsci/bitbucket-branch-source-plugin#1633
 JENKINS-74914:jenkinsci/active-choices-plugin#878
@@ -74630,6 +74783,7 @@ JENKINS-75030:jenkinsci/jaxb-plugin#159
 JENKINS-75031:jenkinsci/last-changes-plugin#175
 JENKINS-75032:jenkinsci/ldap-plugin#602
 JENKINS-75033:jenkinsci/mailer-plugin#604
+JENKINS-75034:jenkinsci/matrix-auth-plugin#349
 JENKINS-75035:jenkinsci/jdk-tool-plugin#122
 JENKINS-75036:jenkinsci/antisamy-markup-formatter-plugin#168
 JENKINS-75037:jenkinsci/pam-auth-plugin#57
@@ -74895,6 +75049,7 @@ JENKINS-75325:jenkinsci/atlassian-bitbucket-server-integration-plugin#740
 JENKINS-75326:jenkinsci/sonar-quality-gates-plugin#110
 JENKINS-75327:jenkinsci/remoting#1507
 JENKINS-75328:jenkinsci/gerrit-trigger-plugin#997
+JENKINS-75329:jenkinsci/matrix-auth-plugin#350
 JENKINS-75330:jenkinsci/role-strategy-plugin#722
 JENKINS-75331:jenkinsci/parameterized-scheduler-plugin#360
 JENKINS-75332:jenkinsci/tap-plugin#182
@@ -75105,6 +75260,7 @@ JENKINS-75547:jenkinsci/cloudbees-disk-usage-simple-plugin#174
 JENKINS-75548:jenkinsci/oic-auth-plugin#830
 JENKINS-75549:jenkinsci/kubernetes-plugin#2748
 JENKINS-75550:jenkinsci/artifactory-plugin#443
+JENKINS-75551:jenkinsci/matrix-auth-plugin#351
 JENKINS-75552:jenkinsci/nodejs-plugin#334
 JENKINS-75553:jenkinsci/bitbucket-branch-source-plugin#1678
 JENKINS-75554:jenkinsci/jenkins#16708
@@ -75561,6 +75717,7 @@ JENKINS-76027:jenkinsci/bitbucket-branch-source-plugin#1710
 JENKINS-76028:jenkinsci/jenkins#16805
 JENKINS-76029:jenkinsci/jenkins#16806
 JENKINS-76030:jenkinsci/atlassian-bitbucket-server-integration-plugin#753
+JENKINS-76031:jenkinsci/matrix-auth-plugin#352
 JENKINS-76032:jenkinsci/pipeline-maven-plugin#1318
 JENKINS-76033:jenkinsci/jenkins#16807
 JENKINS-76034:jenkinsci/kubernetes-plugin#2761
@@ -75904,6 +76061,7 @@ JENKINS-76380:jenkinsci/atlassian-bitbucket-server-integration-plugin#761
 JENKINS-76381:jenkinsci/codesonar-plugin#56
 JENKINS-76382:jenkinsci/codesonar-plugin#57
 JENKINS-76383:jenkinsci/calendar-view-plugin#253
+JENKINS-76384:jenkinsci/matrix-auth-plugin#353
 JENKINS-76385:jenkinsci/bitbucket-branch-source-plugin#1729
 JENKINS-76386:jenkinsci/scm-manager-plugin#94
 JENKINS-76387:jenkinsci/logentries-plugin#4
